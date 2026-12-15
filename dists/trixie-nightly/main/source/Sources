@@ -1,0 +1,897 @@
+Package: tilanux-archive-keyring
+Format: 3.0 (native)
+Binary: tilanux-archive-keyring
+Architecture: all
+Version: 1.1.20261215205727+tcb038327
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://tilanux.github.io/
+Directory: pool/trixie-nightly/main/tilanux-archive-keyring
+Package-List:
+ tilanux-archive-keyring deb misc important arch=all
+Files:
+ dec21c963d505e0cd0716d7fa3e34058 738 tilanux-archive-keyring_1.1.20261215205727+tcb038327.dsc
+ 946e2635f650e7ee0ab7f433dfc70ec7 2420 tilanux-archive-keyring_1.1.20261215205727+tcb038327.tar.xz
+Checksums-Sha1:
+ afab2981d19a4fef12cf605fc5786384846edc22 738 tilanux-archive-keyring_1.1.20261215205727+tcb038327.dsc
+ 626be1222dba8abc82639db37533246487581f03 2420 tilanux-archive-keyring_1.1.20261215205727+tcb038327.tar.xz
+Checksums-Sha256:
+ d4f07d694964207b887663b6d43cd493126f13357db69f6af11ec32925ab716a 738 tilanux-archive-keyring_1.1.20261215205727+tcb038327.dsc
+ aac5c3018c8ac7dad467cd94a37e02f9d01439856fa3eb641836a66725c4f0ff 2420 tilanux-archive-keyring_1.1.20261215205727+tcb038327.tar.xz
+Checksums-Sha512:
+ b455ea58814a05f1bdcbe2e4b7f9fadfeede5a38de821e409e3093f35575c86dad7cae7f85fc4d8747652d1a8b84405f7254fdfa82cd7d7149d9a158d19bd53a 738 tilanux-archive-keyring_1.1.20261215205727+tcb038327.dsc
+ 47a29008944fa220ea0395364d17bfbf06c36a9b601cb56978ea3d5e93ad8af6745d7c7fc30ff6831b7696994da66b11f0d9136812b11740c19b4924c9f11c7a 2420 tilanux-archive-keyring_1.1.20261215205727+tcb038327.tar.xz
+
+Package: tilanux-calculator
+Format: 3.0 (quilt)
+Binary: tilanux-calculator
+Architecture: any
+Version: 1.0~tree20261215205727.b97a563b-1+tf16dad56
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, debhelper-compat (= 13), tilanux-ui-dev
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-calculator
+Package-List:
+ tilanux-calculator deb utils optional arch=any
+Files:
+ 190517ca569d290a7f3f878b012b6c64 1171 tilanux-calculator_1.0~tree20261215205727.b97a563b-1+tf16dad56.dsc
+ 16eb3d6b837e734ade23616ebbc87bbd 123988 tilanux-calculator_1.0~tree20261215205727.b97a563b.orig.tar.xz
+ 9dfaf8a5e4de9f7e9497f8f8d30c8462 2240 tilanux-calculator_1.0~tree20261215205727.b97a563b-1+tf16dad56.debian.tar.xz
+Checksums-Sha1:
+ 69c35843c0a8e05291ef6ff2bba557d5b8433f75 1171 tilanux-calculator_1.0~tree20261215205727.b97a563b-1+tf16dad56.dsc
+ 5c7d32330bb325264f1d8d3747efc9c3d52e04a5 123988 tilanux-calculator_1.0~tree20261215205727.b97a563b.orig.tar.xz
+ cc873b93138a074c9b174c918c9e402e62005a44 2240 tilanux-calculator_1.0~tree20261215205727.b97a563b-1+tf16dad56.debian.tar.xz
+Checksums-Sha256:
+ 65e719354f9dc77080c49408f6ff7cc6e17b103d4b4fc009e3cdb514938ef82b 1171 tilanux-calculator_1.0~tree20261215205727.b97a563b-1+tf16dad56.dsc
+ 6b15538019116c6698f6b8e9f37b42c8b3a6dbef327fedcc3f2f2ba806d03313 123988 tilanux-calculator_1.0~tree20261215205727.b97a563b.orig.tar.xz
+ 94253851b635624e1a13fafe7361da18884270c35053bdc47260da57e4b39449 2240 tilanux-calculator_1.0~tree20261215205727.b97a563b-1+tf16dad56.debian.tar.xz
+Checksums-Sha512:
+ cd27dae5d3da2a8144e2da19fc3d965852b3b502772be299fe31b4d0841a10427a8c9d6a9616b8660126a98a09f6c7ada157f19675a35fb152ba896ecb005ed3 1171 tilanux-calculator_1.0~tree20261215205727.b97a563b-1+tf16dad56.dsc
+ aaf2c8dd113a0d8e65ab6ee9298fbad6a3947e909a48b39672d606004eb4d9be9e7524b9b9d3f6ae900c00d243ac251ac9d9df70afb844431faad9be1189ffc5 123988 tilanux-calculator_1.0~tree20261215205727.b97a563b.orig.tar.xz
+ 15e5365f2664545b57ec25304cd37b09872a3de0cfa83ab19aa3c0b3515f9f7bb840fa13c59c54e65a72fc8bc1fc0c14abefb932cbd3dc0159416353fe1c8a08 2240 tilanux-calculator_1.0~tree20261215205727.b97a563b-1+tf16dad56.debian.tar.xz
+
+Package: tilanux-calendar
+Format: 3.0 (quilt)
+Binary: tilanux-calendar
+Architecture: any
+Version: 1.0~tree20261215205727.44037812-1+t6a5805e3
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, debhelper-compat (= 13), tilanux-ui-dev, libcurl4-openssl-dev, libical-dev, libicu-dev, pkg-config
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-calendar
+Package-List:
+ tilanux-calendar deb utils optional arch=any
+Files:
+ a9da04ded9a7dd39cdb914e68a5117d6 1212 tilanux-calendar_1.0~tree20261215205727.44037812-1+t6a5805e3.dsc
+ afc0c3dfc3eb4f9bb93306d78e917a97 266868 tilanux-calendar_1.0~tree20261215205727.44037812.orig.tar.xz
+ 073e724a992b9777e5a727295f4d5374 2276 tilanux-calendar_1.0~tree20261215205727.44037812-1+t6a5805e3.debian.tar.xz
+Checksums-Sha1:
+ a8c3ab200d8a08d057d537d0bff21028a4d6cb95 1212 tilanux-calendar_1.0~tree20261215205727.44037812-1+t6a5805e3.dsc
+ 611ac9b94b2785343bdac16078fd9d3d48a59984 266868 tilanux-calendar_1.0~tree20261215205727.44037812.orig.tar.xz
+ 7b2c301065da8a9c66a6db5fc43291c00e69e441 2276 tilanux-calendar_1.0~tree20261215205727.44037812-1+t6a5805e3.debian.tar.xz
+Checksums-Sha256:
+ d324e621c7fb91dab828dd93312d1345f6146cb3b0b90a36593090950b87ac26 1212 tilanux-calendar_1.0~tree20261215205727.44037812-1+t6a5805e3.dsc
+ 9f644159c70ed07d48877d67f8b5573ca765560a3a1820384fe092db77360986 266868 tilanux-calendar_1.0~tree20261215205727.44037812.orig.tar.xz
+ db6d979019df5048522e757d1bcb28903bacbc8fbd6e2e6e75b365be9344463e 2276 tilanux-calendar_1.0~tree20261215205727.44037812-1+t6a5805e3.debian.tar.xz
+Checksums-Sha512:
+ de8c3911629a071b7f213322a65e4a12522d99681900bfd5b26021121b5424b3efee361d62c47f3df0452ba50e2f90cbfded9db70a6b04bc3a5876e8ce6af762 1212 tilanux-calendar_1.0~tree20261215205727.44037812-1+t6a5805e3.dsc
+ 64b48b327d1f6238fffbaa59c982242df786dbf61c18917692568117292603092e47d9b837a31806d699d10ff06e415a7e78a4b92e7d97dd9b73d1e1b175ecc4 266868 tilanux-calendar_1.0~tree20261215205727.44037812.orig.tar.xz
+ 9aaf3f0479c2d7148e647248c8e62dce0ad90b7f1cded52c01e7c773e21a90c3f0bd20f2fa3c9e3ebf59a1072ae77e6e93d5782351e5041b27896876deabcfaf 2276 tilanux-calendar_1.0~tree20261215205727.44037812-1+t6a5805e3.debian.tar.xz
+
+Package: tilanux-clock
+Format: 3.0 (quilt)
+Binary: tilanux-clock
+Architecture: any
+Version: 1.0~tree20261215205727.05e06687-1+t3faae21e
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, debhelper-compat (= 13), tilanux-ui-dev, libicu-dev, libpipewire-0.3-dev, pkg-config
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-clock
+Package-List:
+ tilanux-clock deb utils optional arch=any
+Files:
+ e6225cdcbcd977e586effb34d8cf167c 1171 tilanux-clock_1.0~tree20261215205727.05e06687-1+t3faae21e.dsc
+ 57de6e437812b338449939ccc2b7eba6 346692 tilanux-clock_1.0~tree20261215205727.05e06687.orig.tar.xz
+ 8019217dca8ae91a9e70a523fa7b6f72 2588 tilanux-clock_1.0~tree20261215205727.05e06687-1+t3faae21e.debian.tar.xz
+Checksums-Sha1:
+ 2c54da305d4767919605b1f0f187ea7f413ab149 1171 tilanux-clock_1.0~tree20261215205727.05e06687-1+t3faae21e.dsc
+ 5db1bb36ad5322bd5bcb55151ec3b7cd35cda74a 346692 tilanux-clock_1.0~tree20261215205727.05e06687.orig.tar.xz
+ 71edd706f97c7ee138b4492feae8555646184029 2588 tilanux-clock_1.0~tree20261215205727.05e06687-1+t3faae21e.debian.tar.xz
+Checksums-Sha256:
+ fee385245d4a57ce75d1788b1e5d5c03c503b1af7fe0456a26c48fc06b5e543b 1171 tilanux-clock_1.0~tree20261215205727.05e06687-1+t3faae21e.dsc
+ d7845f832844f631f8a998e70df3360bc5d4f93a35176bf6def5df08f22ae4fd 346692 tilanux-clock_1.0~tree20261215205727.05e06687.orig.tar.xz
+ 3ef610314b92956b315fe596e2d5eb69f7bb002662363edea2f87b3ff20cdc06 2588 tilanux-clock_1.0~tree20261215205727.05e06687-1+t3faae21e.debian.tar.xz
+Checksums-Sha512:
+ ce145c2efd73e13296e6c4df26877fdc6aa441db00e663b6f50e85d5b187bd2c83945b2628fce030b426f0a3ccc5fc96197002598a9065c339a2d9021591fc61 1171 tilanux-clock_1.0~tree20261215205727.05e06687-1+t3faae21e.dsc
+ 7e490228c2789b7d87b4d6d88ca970f457e9b3f29d699fccbbbe3981c1d9f9a09c14fcf698d94252ef62b601e5935cb89ff2a67d046f677fcabadb852e8c51e0 346692 tilanux-clock_1.0~tree20261215205727.05e06687.orig.tar.xz
+ d848e840369c60c3a61732c1ad22791bc80cab8b1f273c31b58af2a6ad4d68633e09fc6f6a140534eb856c539ed22eb94df10bff1bb5e3b408e9f1f52807780d 2588 tilanux-clock_1.0~tree20261215205727.05e06687-1+t3faae21e.debian.tar.xz
+
+Package: tilanux-compositor
+Format: 3.0 (quilt)
+Binary: tilanux-compositor
+Architecture: any
+Version: 1.0~tree20261215205727.7ec65dae-1+tb3432b83
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: tilanux-protocols, cmake (>= 3.22), debhelper-compat (= 13), pkg-config, tilanux-platform-dev, tilanux-framework-dev (>= 2.0~), libwayland-dev (>= 1.23), libwayland-bin, wayland-protocols (>= 1.39), libseat-dev, libdrm-dev, libgbm-dev, libegl-dev, libgles-dev, libxkbcommon-dev, libinput-dev, libudev-dev, libpam0g-dev, libpipewire-0.3-dev, libspa-0.2-dev, libsystemd-dev, libharfbuzz-dev, libfreetype-dev, libfontconfig-dev, libicu-dev, libxcb1-dev, libxcb-composite0-dev, libxcb-xfixes0-dev, libxcb-shape0-dev, libxcb-sync-dev, libgstreamer1.0-dev (>= 1.24), libgstreamer-plugins-base1.0-dev (>= 1.24)
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-compositor
+Package-List:
+ tilanux-compositor deb x11 optional arch=any
+Files:
+ baf2f45e640cb58f7251f3c589d009f8 1732 tilanux-compositor_1.0~tree20261215205727.7ec65dae-1+tb3432b83.dsc
+ 49283fa79f62137eb97c5a3f8dc1f650 2136664 tilanux-compositor_1.0~tree20261215205727.7ec65dae.orig.tar.xz
+ 6674e561237b3367b2447ad43b18f6dc 10560 tilanux-compositor_1.0~tree20261215205727.7ec65dae-1+tb3432b83.debian.tar.xz
+Checksums-Sha1:
+ 5d64665425edd27cdb9f3f3cddbb9e334bae3b14 1732 tilanux-compositor_1.0~tree20261215205727.7ec65dae-1+tb3432b83.dsc
+ 0462fcaa9b52dd54f58db855cbdac94280b74412 2136664 tilanux-compositor_1.0~tree20261215205727.7ec65dae.orig.tar.xz
+ 632eefad8240df60632daf79e5598586e0679764 10560 tilanux-compositor_1.0~tree20261215205727.7ec65dae-1+tb3432b83.debian.tar.xz
+Checksums-Sha256:
+ 1f4e2ef44e34380a4ebc05e4d93da8dabb758b642b870cb670abc7c267a1cc15 1732 tilanux-compositor_1.0~tree20261215205727.7ec65dae-1+tb3432b83.dsc
+ 64600cb3d7acbe41f840a9cab065daf57c9fd0ad249c7808ba9481dace3a6eef 2136664 tilanux-compositor_1.0~tree20261215205727.7ec65dae.orig.tar.xz
+ e548622389494b8352ecf47cddad4b3479afd0ce5f5820e4bfd5bfa7a2b86c9a 10560 tilanux-compositor_1.0~tree20261215205727.7ec65dae-1+tb3432b83.debian.tar.xz
+Checksums-Sha512:
+ caf8feeeb0cec920ba512c2c16272cdf0938df428192db49c2f4f4507e5ab7c9f7c50ef0e3d4367a04e5bc546901c845dcb6bd7d57a60d00886fbc7e66fc6daf 1732 tilanux-compositor_1.0~tree20261215205727.7ec65dae-1+tb3432b83.dsc
+ cce9f052b491578bbffa4b2521cb528fa3b5db032c182bc900cf173279983e89642415b2eca6f3536b747baf7d8e02d326744778e5295c831864d613e5e3f8ea 2136664 tilanux-compositor_1.0~tree20261215205727.7ec65dae.orig.tar.xz
+ e2798b523a3dff25fe5c1030fead49dfdaba0d7bccb9b43914c087d065bf56f8de0c38f4bc20c084b5618918dc42c665d46d77e0a2cded129ec222cace772a51 10560 tilanux-compositor_1.0~tree20261215205727.7ec65dae-1+tb3432b83.debian.tar.xz
+
+Package: tilanux-computer-use
+Format: 3.0 (quilt)
+Binary: tilanux-computer-use
+Architecture: any
+Version: 1.0~tree20261215205727.fd13d4d5-1+t0938bc32
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: tilanux-protocols, debhelper-compat (= 13), cargo, rustc, librust-base64-dev (>= 0.22), librust-bitflags-dev (>= 2), librust-jpeg-encoder-dev (>= 0.6), librust-libc-dev (>= 0.2), librust-memmap2-dev (>= 0.9), librust-png-dev (>= 0.17), librust-serde-json-dev (>= 1), librust-wayland-backend-dev (>= 0.3), librust-wayland-client-dev (>= 0.31), librust-wayland-protocols-dev (>= 0.32), librust-wayland-protocols+client-dev, librust-wayland-protocols+staging-dev, librust-wayland-protocols+unstable-dev, librust-wayland-scanner-dev (>= 0.31)
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-computer-use
+Package-List:
+ tilanux-computer-use deb utils optional arch=any
+Files:
+ 8abd81c3b434dcac9ffd807d361857ba 1678 tilanux-computer-use_1.0~tree20261215205727.fd13d4d5-1+t0938bc32.dsc
+ 227620fe592cb0993b0a2f0acf3bc7f7 29428 tilanux-computer-use_1.0~tree20261215205727.fd13d4d5.orig.tar.xz
+ 13c9e1c24b938a173b2f62ce8cc9cc00 2764 tilanux-computer-use_1.0~tree20261215205727.fd13d4d5-1+t0938bc32.debian.tar.xz
+Checksums-Sha1:
+ b7f0b584b73647f706d7155d2300db3a86ce61b7 1678 tilanux-computer-use_1.0~tree20261215205727.fd13d4d5-1+t0938bc32.dsc
+ b5cfb223e9b3c3f4911d5146c31cc79436b1abc4 29428 tilanux-computer-use_1.0~tree20261215205727.fd13d4d5.orig.tar.xz
+ ffe760e987f3192a6a7498f0d6ed0079e4f18a30 2764 tilanux-computer-use_1.0~tree20261215205727.fd13d4d5-1+t0938bc32.debian.tar.xz
+Checksums-Sha256:
+ dbb0de24108476d1326a421a74c37307c261f11319a8c0611b882185c6896602 1678 tilanux-computer-use_1.0~tree20261215205727.fd13d4d5-1+t0938bc32.dsc
+ b648362121316769cbecea7bf0e41dfc7ccb5e9a9fb68a4637d7c7148748155d 29428 tilanux-computer-use_1.0~tree20261215205727.fd13d4d5.orig.tar.xz
+ 8f7a3b7ed53044b22acc36493b04e79add66a9d1dc32d60d32f7c4431c2b1bf7 2764 tilanux-computer-use_1.0~tree20261215205727.fd13d4d5-1+t0938bc32.debian.tar.xz
+Checksums-Sha512:
+ a0c66cf3c24174b0439740edf19c7459246477050bd9c7671e830823c2156941e710716fdfa0fceae040e0eb5468a4f8e5592e4b3ab3d1bbea417c11ba4594e8 1678 tilanux-computer-use_1.0~tree20261215205727.fd13d4d5-1+t0938bc32.dsc
+ 6544176324f28ecc6a9e4d9b4ad0ff4aea25a1b516680c82220aaf8a0ad12fe8c9f6ad4c62afde82a4c51e1e587fce36c7bf5f178410d895575ca0a4969e8da5 29428 tilanux-computer-use_1.0~tree20261215205727.fd13d4d5.orig.tar.xz
+ e839b8b923ec25f5e959b173173c4eb7840b4d7b2f506dce2c491f320a90c93807d1c67f905f76d9ab0c2e0804c62d68b9ecebdaa19c5b6f8dd8d7cc0b052893 2764 tilanux-computer-use_1.0~tree20261215205727.fd13d4d5-1+t0938bc32.debian.tar.xz
+
+Package: tilanux-core
+Format: 3.0 (quilt)
+Binary: tilanux-core
+Architecture: any
+Version: 1.0~tree20261215205727.efba0215-1+t2c9e536d
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake (>= 3.22), debhelper-compat (= 13), tilanux-ui-dev, tilanux-framework-dev (>= 2.0~), pkg-config, libwayland-bin, libwayland-dev, wayland-protocols (>= 1.39), libavcodec-dev, libavformat-dev, libavutil-dev, libswscale-dev, libva-dev, libdrm-dev, libgbm-dev, libsystemd-dev, libfontconfig-dev, libicu-dev, libpipewire-0.3-dev, libspa-0.2-dev
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-core
+Package-List:
+ tilanux-core deb devel optional arch=any
+Files:
+ 80cff9e68195ca9782ac82f4ba6b8a6e 1416 tilanux-core_1.0~tree20261215205727.efba0215-1+t2c9e536d.dsc
+ 8767e64f74e962a9ff20e882389b1997 192256 tilanux-core_1.0~tree20261215205727.efba0215.orig.tar.xz
+ ffbef077d07ceffec7fe5a896202e805 3260 tilanux-core_1.0~tree20261215205727.efba0215-1+t2c9e536d.debian.tar.xz
+Checksums-Sha1:
+ b8a2278feeeebcd4b7cbdacbd209334043d85703 1416 tilanux-core_1.0~tree20261215205727.efba0215-1+t2c9e536d.dsc
+ 2592f9955d210565e969b249775301c177c9ce82 192256 tilanux-core_1.0~tree20261215205727.efba0215.orig.tar.xz
+ 53dbe5c0a729e7dddd4056818827a209214852e0 3260 tilanux-core_1.0~tree20261215205727.efba0215-1+t2c9e536d.debian.tar.xz
+Checksums-Sha256:
+ e55a6c453aa56467b0a0907c3a8105afe9df1d3ac031d89953bc62b1c4d83423 1416 tilanux-core_1.0~tree20261215205727.efba0215-1+t2c9e536d.dsc
+ 8661960d6c937780bb83e7dd164c0ba66e2fbb8de1baa8ab3ec87a8eb94e7fa3 192256 tilanux-core_1.0~tree20261215205727.efba0215.orig.tar.xz
+ e69afde26c8d1202b6c0d8bf4b3a9b2946286bc91317fb2ca4a082bc261f0d39 3260 tilanux-core_1.0~tree20261215205727.efba0215-1+t2c9e536d.debian.tar.xz
+Checksums-Sha512:
+ cebacf611a38adcaef47263229edbbf01df77d1da433135011ae09a5150bcfe6cbed11c228eb79a8ccec160b4c5cab319dd457fe269347968619e29b0f6c190a 1416 tilanux-core_1.0~tree20261215205727.efba0215-1+t2c9e536d.dsc
+ 1a54db139659dca0f5ce614d0307e14766cee65793f4b46f3dec50aa1eb52baed15e37c823215acb3aee3a00eb53838560b29251f9b0c632fb3217880f70dc14 192256 tilanux-core_1.0~tree20261215205727.efba0215.orig.tar.xz
+ 09babd0c0d2ec0382c63405e9fdd4a55bb838ec17cfed8081749f7a8761aca83f47bebde365848bb7e5cecef940894399cc5900f9faa0836acdc3687c231698a 3260 tilanux-core_1.0~tree20261215205727.efba0215-1+t2c9e536d.debian.tar.xz
+
+Package: tilanux-desktop
+Format: 3.0 (native)
+Binary: tilanux-desktop, tilanux-system
+Architecture: all
+Version: 1.3.20261215205727+tcb806874
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-desktop
+Package-List:
+ tilanux-desktop deb oldlibs optional arch=all
+ tilanux-system deb metapackages optional arch=all
+Files:
+ 964820ec4e5695a4398fa73a1c88d887 767 tilanux-desktop_1.3.20261215205727+tcb806874.dsc
+ aa7a2383c8fd91e79b88d922941f7793 6824 tilanux-desktop_1.3.20261215205727+tcb806874.tar.xz
+Checksums-Sha1:
+ 50e66d89a2de85cf4956f372c78cd8bb2eab6a9d 767 tilanux-desktop_1.3.20261215205727+tcb806874.dsc
+ 707f345d0a43cef9e97330457909af8222f9ee52 6824 tilanux-desktop_1.3.20261215205727+tcb806874.tar.xz
+Checksums-Sha256:
+ b2f6c5634d05a284e90c418ca77f59e54d6bb38fa4a5ef6ce600cdcd244e2caa 767 tilanux-desktop_1.3.20261215205727+tcb806874.dsc
+ 811142d2ebc886e2226647bd490b2a0e2abf5e4389da920df99e4f481cb29a2f 6824 tilanux-desktop_1.3.20261215205727+tcb806874.tar.xz
+Checksums-Sha512:
+ d66ee58e48d99af167b41b860d5a7883e046dc8daa0d9d457bf4cb95ff32138e58b0fd8d07da05dc3c85a338dbcb60106794a80109fab9e6a1b0ae3a92625619 767 tilanux-desktop_1.3.20261215205727+tcb806874.dsc
+ c104513929e9e5118cf7fb4779fa78a0a0e884bafc1b0787ade6e8cfa83eedf18d1da44d30f8f9caf3b6c210099dbf6ab169cdbed092c0ba299646bca4ecec24 6824 tilanux-desktop_1.3.20261215205727+tcb806874.tar.xz
+
+Package: tilanux-disk-utility
+Format: 3.0 (quilt)
+Binary: tilanux-disk-utility
+Architecture: any
+Version: 1.0~tree20261215205727.ee92eace-1+t23eb72a9
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, debhelper-compat (= 13), tilanux-ui-dev
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-disk-utility
+Package-List:
+ tilanux-disk-utility deb utils optional arch=any
+Files:
+ 9df1b2ba1b4a93d00415b5707006b91e 1189 tilanux-disk-utility_1.0~tree20261215205727.ee92eace-1+t23eb72a9.dsc
+ c7211c4241aa6c8f57e053aaa180c4fe 410072 tilanux-disk-utility_1.0~tree20261215205727.ee92eace.orig.tar.xz
+ 3d811c2166b4fc35ae2128d26f3dd4e9 2400 tilanux-disk-utility_1.0~tree20261215205727.ee92eace-1+t23eb72a9.debian.tar.xz
+Checksums-Sha1:
+ f7f99f65475b739fde6dea1e87aa43a6871abb37 1189 tilanux-disk-utility_1.0~tree20261215205727.ee92eace-1+t23eb72a9.dsc
+ bc34f781eec9766f8e2bee48e4f4e9e86fc639a9 410072 tilanux-disk-utility_1.0~tree20261215205727.ee92eace.orig.tar.xz
+ e1db8f7787769bbe368e29f86ad63eb1f3cb9e91 2400 tilanux-disk-utility_1.0~tree20261215205727.ee92eace-1+t23eb72a9.debian.tar.xz
+Checksums-Sha256:
+ 5f2ee3fb766b5772de55cfd1ee8045454f4689d99e49b3ef3b3ff31317bbd6bf 1189 tilanux-disk-utility_1.0~tree20261215205727.ee92eace-1+t23eb72a9.dsc
+ d6744d4adf9d8cbedd4a81ef09eab32eef80364029a53f53a6ee36688cb52fb5 410072 tilanux-disk-utility_1.0~tree20261215205727.ee92eace.orig.tar.xz
+ 8f1fcfb686f058251fb5062f2d8c8ecb493339abf310fb7834cea68febe469fc 2400 tilanux-disk-utility_1.0~tree20261215205727.ee92eace-1+t23eb72a9.debian.tar.xz
+Checksums-Sha512:
+ 68069328f3d90a04cf041ed3d478ee5971611407cf2f7153a27d64c9d490c307b968ba5ea19d1a5091d0b44a2f2565c8520703b31ad1cb54885258d502a43292 1189 tilanux-disk-utility_1.0~tree20261215205727.ee92eace-1+t23eb72a9.dsc
+ 05ed8d67bdbe2511e4a630c32652ef6a809e6d0e939faf1f1074d833de1086d5d760494631ea2de1a7adeae6798b416a29ee8410847ed63e6589c5d1f9cff1b5 410072 tilanux-disk-utility_1.0~tree20261215205727.ee92eace.orig.tar.xz
+ f17f97c9eebcc4691cc5913ca70e735f2e5c96ca13a0f07e6bdddb32612aa81f42b39dc2f4fc123158190fe8d957c7d86fd1b9b6d433d0f5bd2779ddb56d0caa 2400 tilanux-disk-utility_1.0~tree20261215205727.ee92eace-1+t23eb72a9.debian.tar.xz
+
+Package: tilanux-dm
+Format: 3.0 (quilt)
+Binary: tilanux-dm
+Architecture: any
+Version: 1.0~tree20261215205727.406ef6ec-1+tb50f780a
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake (>= 3.22), debhelper-compat (= 13), tilanux-foundation-dev, libpam0g-dev, libsystemd-dev
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-dm
+Package-List:
+ tilanux-dm deb x11 optional arch=any
+Files:
+ 82cdd1634a5e4dfe1a993fe2536fd628 1142 tilanux-dm_1.0~tree20261215205727.406ef6ec-1+tb50f780a.dsc
+ 040ddf9912cf33b76159271da6cb4959 33856 tilanux-dm_1.0~tree20261215205727.406ef6ec.orig.tar.xz
+ d3e19d7f58c20b9e7a89a01004733e54 2580 tilanux-dm_1.0~tree20261215205727.406ef6ec-1+tb50f780a.debian.tar.xz
+Checksums-Sha1:
+ c2846e39ad25917e6a65f812d5cf41992a7ca953 1142 tilanux-dm_1.0~tree20261215205727.406ef6ec-1+tb50f780a.dsc
+ c04309f9d191488d7d604c4d74033c91a1cfa77f 33856 tilanux-dm_1.0~tree20261215205727.406ef6ec.orig.tar.xz
+ 23ccfd3342b6caff96399e83fb446ef01d16e052 2580 tilanux-dm_1.0~tree20261215205727.406ef6ec-1+tb50f780a.debian.tar.xz
+Checksums-Sha256:
+ b8b00b5e85b47c89f19e62bd6f4e2e62078384fb8b028d881d5f73ef600b9aff 1142 tilanux-dm_1.0~tree20261215205727.406ef6ec-1+tb50f780a.dsc
+ 6f9483e21b61809c86466ec50a665dcfe39f529459031deef422f220d2cc19f1 33856 tilanux-dm_1.0~tree20261215205727.406ef6ec.orig.tar.xz
+ 0fdb091cdf6c531816c606a380adc6f8443276510e070771375c1b0136c6adb4 2580 tilanux-dm_1.0~tree20261215205727.406ef6ec-1+tb50f780a.debian.tar.xz
+Checksums-Sha512:
+ 49be40af692025899ec68d30403e6503467fbb5ca874025bc7a252b3c121cb7fc47ab47387b3d31ee7422045322d141c5c1556fa6ed33082c8baa0847700ac81 1142 tilanux-dm_1.0~tree20261215205727.406ef6ec-1+tb50f780a.dsc
+ 0be514d4705dca4559f3d3bb08000ecd46a53e8b49c04650c47119a635bea3deabe871b52b20d620491d470fb4e22eb3a0eae6442750386a67585531858577f0 33856 tilanux-dm_1.0~tree20261215205727.406ef6ec.orig.tar.xz
+ 4608b68a5a663b895061bd63ed9fb23bea6013b19db3152d1988807d33bea95b3ced709da0cd9f34cd84eb1444862ac316b206195ebb4968adb72a61b69db451 2580 tilanux-dm_1.0~tree20261215205727.406ef6ec-1+tb50f780a.debian.tar.xz
+
+Package: tilanux-file-services
+Format: 3.0 (quilt)
+Binary: tilanux-file-services
+Architecture: any
+Version: 1.0~tree20261215205727.3ac487b1-1+t7ee7e242
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, debhelper-compat (= 13), tilanux-ui-dev, tilanux-framework-dev (>= 2.0~), libarchive-dev, libbz2-dev, libfuse3-dev, libicu-dev, liblzfse-dev, liblzma-dev, libmtp-dev, libsmbclient-dev, libssh-dev, libudev-dev, libzip-dev, pkg-config, zlib1g-dev
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-file-services
+Package-List:
+ tilanux-file-services deb devel optional arch=any
+Files:
+ fdac7649e37926df6d6ed6eee29066b1 1403 tilanux-file-services_1.0~tree20261215205727.3ac487b1-1+t7ee7e242.dsc
+ 5990a8f06cdd884139dcce44c85714df 144560 tilanux-file-services_1.0~tree20261215205727.3ac487b1.orig.tar.xz
+ fc960aea319036abe68fab92884d7698 2324 tilanux-file-services_1.0~tree20261215205727.3ac487b1-1+t7ee7e242.debian.tar.xz
+Checksums-Sha1:
+ 0a8bfbd039c2bfafc5e1d2dffc7cf44a19d07a51 1403 tilanux-file-services_1.0~tree20261215205727.3ac487b1-1+t7ee7e242.dsc
+ 4f488abc20ab7e7921e2d274e0772532e8346b4d 144560 tilanux-file-services_1.0~tree20261215205727.3ac487b1.orig.tar.xz
+ 56e717c5d406ed88b703c9eb02ba279dd62352ed 2324 tilanux-file-services_1.0~tree20261215205727.3ac487b1-1+t7ee7e242.debian.tar.xz
+Checksums-Sha256:
+ 61e5a9d9aba77ed7c99298d343ae52fbc82b5ab19bef315f52d925a35940d57b 1403 tilanux-file-services_1.0~tree20261215205727.3ac487b1-1+t7ee7e242.dsc
+ ee200cdb5aad778e0d78556597ab03d4ecfeee1d1817a345d1ca3d42eea87d4d 144560 tilanux-file-services_1.0~tree20261215205727.3ac487b1.orig.tar.xz
+ 7caca1f4918ba0bf440dbf20842d93d0152430d3ef43ea987c26fd4014a35156 2324 tilanux-file-services_1.0~tree20261215205727.3ac487b1-1+t7ee7e242.debian.tar.xz
+Checksums-Sha512:
+ a886d82096c4f95680f9d1dc4b27b97432bae965d427b3b24442035dd6aaff5efeeec664173c0212dc2e9d9e952f2e1e5052252279771275493069715417b0dc 1403 tilanux-file-services_1.0~tree20261215205727.3ac487b1-1+t7ee7e242.dsc
+ c940bc23d675dde61eccf145c4461c83cf11f999acbe16c872de6bcca58a742e1054a775a7dca89d23e741994caa515454afeb4eebbc305e72676c3495dd2713 144560 tilanux-file-services_1.0~tree20261215205727.3ac487b1.orig.tar.xz
+ 53f2c90ed1d4bac87a5452dc3d9fbf8e3f7ad243e3af4eba0cf368321d9828efeaaae86103ef3014aba33a9f2f0233341da9a80cf895f10f6accedb83e882436 2324 tilanux-file-services_1.0~tree20261215205727.3ac487b1-1+t7ee7e242.debian.tar.xz
+
+Package: tilanux-filemanager
+Format: 3.0 (quilt)
+Binary: tilanux-filemanager
+Architecture: any
+Version: 1.1~tree20261215205727.7ddd17f0-1+t5e5c2a91
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, debhelper-compat (= 13), tilanux-platform-dev, tilanux-framework-dev (>= 2.0~), libarchive-dev, libicu-dev, pkg-config
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-filemanager
+Package-List:
+ tilanux-filemanager deb devel optional arch=any
+Files:
+ a03c6fa84294ced2690189908df6f687 1259 tilanux-filemanager_1.1~tree20261215205727.7ddd17f0-1+t5e5c2a91.dsc
+ a8bededba5bf5c8d85956f37a619d737 526900 tilanux-filemanager_1.1~tree20261215205727.7ddd17f0.orig.tar.xz
+ 322dac43ef5fdf952b0109330638629d 2652 tilanux-filemanager_1.1~tree20261215205727.7ddd17f0-1+t5e5c2a91.debian.tar.xz
+Checksums-Sha1:
+ 954d4f843ca998564e49720511f029fb38e65e30 1259 tilanux-filemanager_1.1~tree20261215205727.7ddd17f0-1+t5e5c2a91.dsc
+ 8708b312b2f2aa919a3ff7928c1903d46a5a1b9c 526900 tilanux-filemanager_1.1~tree20261215205727.7ddd17f0.orig.tar.xz
+ 4ec7926b1f459ad5787f26d73944744e06bcc8c3 2652 tilanux-filemanager_1.1~tree20261215205727.7ddd17f0-1+t5e5c2a91.debian.tar.xz
+Checksums-Sha256:
+ f7e45f5d93a75d8a8bd23fce00aaea0893afd7c6c596f3d47abc38c86a7ab38f 1259 tilanux-filemanager_1.1~tree20261215205727.7ddd17f0-1+t5e5c2a91.dsc
+ 93364d6d3dff29235f69b473d69bf42bbd2083af85ecf40c77afeb5381602083 526900 tilanux-filemanager_1.1~tree20261215205727.7ddd17f0.orig.tar.xz
+ c1429956d62a60ac87690edf36d229cfcfcd496ace373e066045ee9a9b545da0 2652 tilanux-filemanager_1.1~tree20261215205727.7ddd17f0-1+t5e5c2a91.debian.tar.xz
+Checksums-Sha512:
+ 3dcb3035ea9c21fecf0e469bb871725ee907d74f80e40f1a457d66416397b315c8d2be36fc4cb4f3b4e38be8d3de0d4a6d0f62b558c008aee2f97a68e5f6e864 1259 tilanux-filemanager_1.1~tree20261215205727.7ddd17f0-1+t5e5c2a91.dsc
+ 909f5497c212cd506e246e2af7013c9768f120243e809e708164d3954e397c1cff0cee6c9fa160310fe7290220dcc435c54ba95eaff3413a9b62cd57f0286d64 526900 tilanux-filemanager_1.1~tree20261215205727.7ddd17f0.orig.tar.xz
+ 6f72d2eeac6b67601ce0bed408347961c39f5929fbd66888c7aadc79315edaac1a85a9b22a8f9b356a890eb2f55363afe6b42bb5b58bafed098bfa414cb06bd3 2652 tilanux-filemanager_1.1~tree20261215205727.7ddd17f0-1+t5e5c2a91.debian.tar.xz
+
+Package: tilanux-foundation
+Format: 3.0 (quilt)
+Binary: tilanux-foundation, tilanux-foundation-dev
+Architecture: any
+Version: 1.0~tree20261215205727.a557bbfe-1+t4e16ee2e
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, debhelper-compat (= 13), pkg-config, libsystemd-dev, libicu-dev
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-foundation
+Package-List:
+ tilanux-foundation deb libs optional arch=any
+ tilanux-foundation-dev deb libdevel optional arch=any
+Files:
+ c3b6dd9b3c979ad1f9b52373c95d90f3 1273 tilanux-foundation_1.0~tree20261215205727.a557bbfe-1+t4e16ee2e.dsc
+ ac47bc3acf3b7ac46cb2e1653b6cef37 110516 tilanux-foundation_1.0~tree20261215205727.a557bbfe.orig.tar.xz
+ b2567fa0b4ef623fe7f365e333f2fa60 2892 tilanux-foundation_1.0~tree20261215205727.a557bbfe-1+t4e16ee2e.debian.tar.xz
+Checksums-Sha1:
+ 311d25465f0ba65816966c6d10a9795793ed7852 1273 tilanux-foundation_1.0~tree20261215205727.a557bbfe-1+t4e16ee2e.dsc
+ 7cbcf006fddc5bb46bdffdb1cdc68fcc78b0b74c 110516 tilanux-foundation_1.0~tree20261215205727.a557bbfe.orig.tar.xz
+ e6e47bb58baa0c218457216d81c5d25647f92c57 2892 tilanux-foundation_1.0~tree20261215205727.a557bbfe-1+t4e16ee2e.debian.tar.xz
+Checksums-Sha256:
+ d926b409add7d2c6d320953fceeb735104bbe453e2869f2502c8ef68f95ebf2c 1273 tilanux-foundation_1.0~tree20261215205727.a557bbfe-1+t4e16ee2e.dsc
+ ce2c9fbe1d1ed6232519f2cfb16b632a9d204816e7b4692aed44c1b4bf5a208f 110516 tilanux-foundation_1.0~tree20261215205727.a557bbfe.orig.tar.xz
+ d27942be4149bb1d5d22eb8e95f69f4470145c70fc9245b426e0b4ab9dd4d0a8 2892 tilanux-foundation_1.0~tree20261215205727.a557bbfe-1+t4e16ee2e.debian.tar.xz
+Checksums-Sha512:
+ e608e1fa27e4047c2e3ee03225711255c2f57cf8560e139b9d00f23edf71af8b61b357a83f9043838e64d9a1e0221a98e18b9e5daeb3d9cd3705053a45b5b373 1273 tilanux-foundation_1.0~tree20261215205727.a557bbfe-1+t4e16ee2e.dsc
+ 1704d2785fefd1e8c4a54a749a9f4deab82680b662ee8d06a5e736fdb7f6fd5778359e044d71e33ea553e9c6f8dbe0023837620ff7918c240a0cc2ce79e461f6 110516 tilanux-foundation_1.0~tree20261215205727.a557bbfe.orig.tar.xz
+ 9fc5f60356c9365fd962ce9cf1f4f41bbbdd6ecbc7c9c6d8acb351b7d6f95470a7972f0f00ca89040cffe3526bab377684a9948dccfe0384e094306ff5c52c33 2892 tilanux-foundation_1.0~tree20261215205727.a557bbfe-1+t4e16ee2e.debian.tar.xz
+
+Package: tilanux-framework
+Format: 3.0 (quilt)
+Binary: tilanux-framework, tilanux-framework-dev
+Architecture: any
+Version: 2.0~tree20261215205727.bc85e744-1+t63235800
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, debhelper-compat (= 13), tilanux-ui-dev, libabsl-dev, libfontconfig-dev, libfreetype-dev, libharfbuzz-dev, libhwy-dev, libicu-dev, libjpeg-dev, liblcms2-dev, libopenjp2-7-dev, libpng-dev, libsystemd-dev, libpipewire-0.3-dev (>= 0.3.65), libspa-0.2-dev, pkg-config, zlib1g-dev
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-framework
+Package-List:
+ tilanux-framework deb devel optional arch=any
+ tilanux-framework-dev deb libdevel optional arch=any
+Files:
+ d22ca5f414c1d28c5a0490108d710b2b 1478 tilanux-framework_2.0~tree20261215205727.bc85e744-1+t63235800.dsc
+ 58395262214fb6bea9073598861161fa 2737040 tilanux-framework_2.0~tree20261215205727.bc85e744.orig.tar.xz
+ ee310ffe73f886a12414ad8db7068ef2 3064 tilanux-framework_2.0~tree20261215205727.bc85e744-1+t63235800.debian.tar.xz
+Checksums-Sha1:
+ 92e6ec02b68d50fe06fef7f2f27625f43ea46a45 1478 tilanux-framework_2.0~tree20261215205727.bc85e744-1+t63235800.dsc
+ 5011b27b44d24b020b6e9a719750c50729b0cecc 2737040 tilanux-framework_2.0~tree20261215205727.bc85e744.orig.tar.xz
+ 5d71f2d9da9f29674a312d0a1ed3ebfaf21c070e 3064 tilanux-framework_2.0~tree20261215205727.bc85e744-1+t63235800.debian.tar.xz
+Checksums-Sha256:
+ 021d5247faf63ee1cac9a7244d40ad31dd011e0909cf02a5cd3cc46609d85816 1478 tilanux-framework_2.0~tree20261215205727.bc85e744-1+t63235800.dsc
+ 58357e6591a857c15668a9fe0f5b1087bda31541147491128b8c8bc889dff34e 2737040 tilanux-framework_2.0~tree20261215205727.bc85e744.orig.tar.xz
+ 3c9c56baf83dc02e8b723669a1ddaa7b972b402b8c62fcc7bf54fb074c34b6f9 3064 tilanux-framework_2.0~tree20261215205727.bc85e744-1+t63235800.debian.tar.xz
+Checksums-Sha512:
+ c9f0b70362d593280a257a55b2c2975edab94365c52f05d46779dcfdaf8cd98a61ce46b138036a726ecbe0e165671ac8978e262a159ce225097817219d2d52b0 1478 tilanux-framework_2.0~tree20261215205727.bc85e744-1+t63235800.dsc
+ dd9d65bd4bc1e010330612a6472948f3f6b09abefc03f904d5727064859102401cc9e83b5571e5d267c2f04a11b7297ec0bdaa7c2ce0b8bbb0c3ce518c4488a9 2737040 tilanux-framework_2.0~tree20261215205727.bc85e744.orig.tar.xz
+ b841fd99dccace9cf1bcd443467237a89190e43e72342b303d709de6a48acdd7de34efae60e702d52dd66b730995c15175203f511fc3dd8b816b6396cac35ecf 3064 tilanux-framework_2.0~tree20261215205727.bc85e744-1+t63235800.debian.tar.xz
+
+Package: tilanux-ghostty-vt
+Format: 3.0 (quilt)
+Binary: tilanux-ghostty-vt-dev
+Architecture: any
+Version: 1.0.1-1.20261215205727+tdf98992e
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/ghostty-org/ghostty
+Directory: pool/trixie-nightly/main/tilanux-ghostty-vt
+Package-List:
+ tilanux-ghostty-vt-dev deb libdevel optional arch=any
+Files:
+ b94da5fd206b567a92c0dbc91eadddb1 1345 tilanux-ghostty-vt_1.0.1-1.20261215205727+tdf98992e.dsc
+ e5faeed5a6bbb20fac80a934102be557 5865322 tilanux-ghostty-vt_1.0.1.orig-zigdeps.tar.gz
+ bd49dc788c9f07bb9547dcf97781a9f1 4522238 tilanux-ghostty-vt_1.0.1.orig.tar.gz
+ a9d7e51392ba9a7ed8edc0f4c8a0e627 4432 tilanux-ghostty-vt_1.0.1-1.20261215205727+tdf98992e.debian.tar.xz
+Checksums-Sha1:
+ 175bb10b55d90d68ac985ab3798b502b2700efc3 1345 tilanux-ghostty-vt_1.0.1-1.20261215205727+tdf98992e.dsc
+ 12352a3df3f72408764768aabe3691e85abb8ce0 5865322 tilanux-ghostty-vt_1.0.1.orig-zigdeps.tar.gz
+ b1ceef38bc0a7b9dfd8b160aec0b8f08e912e08b 4522238 tilanux-ghostty-vt_1.0.1.orig.tar.gz
+ a6d9e47801291949b3e9c3748ac139cc255c934b 4432 tilanux-ghostty-vt_1.0.1-1.20261215205727+tdf98992e.debian.tar.xz
+Checksums-Sha256:
+ 834f7159ce4737c8f436c14ef1afcd37ff7c55b5ae027215638d248548b1063b 1345 tilanux-ghostty-vt_1.0.1-1.20261215205727+tdf98992e.dsc
+ 91a4e10960a52bf5bf4b15aa2a2cddaff8a89d6cd903d3055bda4fd17de3356d 5865322 tilanux-ghostty-vt_1.0.1.orig-zigdeps.tar.gz
+ 333dfce97641ef9b536bb9e08907ad86abaaada50e8f7417b70d9284adef37aa 4522238 tilanux-ghostty-vt_1.0.1.orig.tar.gz
+ b044b97673e970b23659c2f375d26ca6e14cd0f035a8d7fc7b2524cfeebd34c3 4432 tilanux-ghostty-vt_1.0.1-1.20261215205727+tdf98992e.debian.tar.xz
+Checksums-Sha512:
+ 4d99bc861d6fdf7ae34728f3c6b0f372b3302d9338eb3c717462f39323666109c63c33174f0a40e82c807220187bfea289a5ff0742c41251b228da2f922c286b 1345 tilanux-ghostty-vt_1.0.1-1.20261215205727+tdf98992e.dsc
+ b741c19118a800a61105750fabceef84585d404da92a3082baaab087b71f26800c24cfd2841ce18859a5f23a53d17d2f24f41231ce30be010e446752a813de9d 5865322 tilanux-ghostty-vt_1.0.1.orig-zigdeps.tar.gz
+ 74ad5ab2d8f62ddfbf7e0904803008c2cf3769dd29de3dc700d39f1fd01cb1827b3d663ced2d365137e2cf0f0fa33abc3eaf98327e429a206a1156da59b7f688 4522238 tilanux-ghostty-vt_1.0.1.orig.tar.gz
+ 771faa4891be9d1decacee6130604cb4f441589cd730457adcb5769d0d3d1b6dde367a7c4abe976e1a98ec86e02c435bc88c74b1abd586a6902a5da7d5170455 4432 tilanux-ghostty-vt_1.0.1-1.20261215205727+tdf98992e.debian.tar.xz
+
+Package: tilanux-icon-theme
+Format: 3.0 (quilt)
+Binary: tilanux-icon-theme
+Architecture: all
+Version: 1.0~tree20261215205727.191c219d-1+ta22cc654
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, debhelper-compat (= 13), gtk-update-icon-cache
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-icon-theme
+Package-List:
+ tilanux-icon-theme deb x11 optional arch=all
+Files:
+ 01771572f85d71745dccb8d498702050 1179 tilanux-icon-theme_1.0~tree20261215205727.191c219d-1+ta22cc654.dsc
+ e60fa32be34bf3395d37b476e3f44519 3136220 tilanux-icon-theme_1.0~tree20261215205727.191c219d.orig.tar.xz
+ edf237aaebfe2a56d0a2e09e6eeafbfa 1472 tilanux-icon-theme_1.0~tree20261215205727.191c219d-1+ta22cc654.debian.tar.xz
+Checksums-Sha1:
+ 72150b559e087b286cf4b3eb1e0305b29a266f20 1179 tilanux-icon-theme_1.0~tree20261215205727.191c219d-1+ta22cc654.dsc
+ 793afe074e39a2dc55bd1369341b7382a6bfb421 3136220 tilanux-icon-theme_1.0~tree20261215205727.191c219d.orig.tar.xz
+ 5960b110484253d1c484945624714960652abd96 1472 tilanux-icon-theme_1.0~tree20261215205727.191c219d-1+ta22cc654.debian.tar.xz
+Checksums-Sha256:
+ ca35405072d35d29f6bfc68b0ea75819cf2dc576376337bec6e2f9c794f802d7 1179 tilanux-icon-theme_1.0~tree20261215205727.191c219d-1+ta22cc654.dsc
+ 0aec2b9c77256ec89c6f75169bf325e2940af1d63d36584a68d262e880e82d2a 3136220 tilanux-icon-theme_1.0~tree20261215205727.191c219d.orig.tar.xz
+ 469f8ba84c9d25871a52181acb3bd2f3156ba6ed750ae32d6a69734a191359d8 1472 tilanux-icon-theme_1.0~tree20261215205727.191c219d-1+ta22cc654.debian.tar.xz
+Checksums-Sha512:
+ ced51fea311b37938541d5044cecfe517caa8399c74f4d5d856ec141e735e1cc0e9b44c86db26d1fd708d1b8bbf3aa994147888fcfbe2f4f6035118d1a66c610 1179 tilanux-icon-theme_1.0~tree20261215205727.191c219d-1+ta22cc654.dsc
+ 00f9536afc16f0d6b608105126305ebb31402316289cddfd16c796c9cc3864af9c50fde2501245dc388c5b153c92dcc5678bb942062bb155ce28fa09501cdd11 3136220 tilanux-icon-theme_1.0~tree20261215205727.191c219d.orig.tar.xz
+ 4b017f6c83ba5e860ce015ebe31c9ede0522ac7c3190aea6b413d37ff7b4da157a686ac5c609e7672e4e454fdf425678d5202e4c093cf71a7cff5d06e10a51a2 1472 tilanux-icon-theme_1.0~tree20261215205727.191c219d-1+ta22cc654.debian.tar.xz
+
+Package: tilanux-installer
+Format: 3.0 (quilt)
+Binary: tilanux-installer
+Architecture: any
+Version: 1.1~tree20261215205727.808e6839-1+te51fff63
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, debhelper-compat (= 13), libicu-dev, tilanux-ui-dev, pkg-config
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-installer
+Package-List:
+ tilanux-installer deb admin optional arch=any
+Files:
+ 02da37a49fdfdb94c3514c01d208ee8b 1183 tilanux-installer_1.1~tree20261215205727.808e6839-1+te51fff63.dsc
+ 2dc7000e3b7eafc6c27dfafe5c7b9a56 89760 tilanux-installer_1.1~tree20261215205727.808e6839.orig.tar.xz
+ 170b71abd1573a2b611257115f19f1bc 2708 tilanux-installer_1.1~tree20261215205727.808e6839-1+te51fff63.debian.tar.xz
+Checksums-Sha1:
+ 2aeda387ec3561708e2b58c4305e639a43e8f992 1183 tilanux-installer_1.1~tree20261215205727.808e6839-1+te51fff63.dsc
+ a7cda7890947892743b3ee0bb66ffe4179e71fe2 89760 tilanux-installer_1.1~tree20261215205727.808e6839.orig.tar.xz
+ 00be8de4556a887ec93ddee4e3b0067f2886d49c 2708 tilanux-installer_1.1~tree20261215205727.808e6839-1+te51fff63.debian.tar.xz
+Checksums-Sha256:
+ 3c5c31deb80f3bd081c8fc21f4ee3b20ff037e7acc077f69b082b3a0547a3e3c 1183 tilanux-installer_1.1~tree20261215205727.808e6839-1+te51fff63.dsc
+ a69538a537824b455f7322ff3961ea66a8c977073654c98dc54e6612c1c5a0f1 89760 tilanux-installer_1.1~tree20261215205727.808e6839.orig.tar.xz
+ a228e767575b37dd821390af148139244ce311616a663ca9b892adc5a24953b3 2708 tilanux-installer_1.1~tree20261215205727.808e6839-1+te51fff63.debian.tar.xz
+Checksums-Sha512:
+ 1548aea6b404809751846f8f98f9da6c7833bc655b65f009b22721925e91d01f83f74fbe097d0faad5ae9c724e047dd0b7f0a1b6b047dcbd9c83cfc2051d9333 1183 tilanux-installer_1.1~tree20261215205727.808e6839-1+te51fff63.dsc
+ 9fe0adbe757600a1481037092ea3c06224d422c5e436f160454d0559d5f0f4da07cfce07124349ea38a4e387716cca4a46bfe8272c8189fec58233082d83d576 89760 tilanux-installer_1.1~tree20261215205727.808e6839.orig.tar.xz
+ 38af953eb6a1ead0a1439341e9143b8972309417467c28b95ffc3e4ebf601a773c9b19ae2f2616f86c8b67463ff2348260c0df4e6908fd7fbb5ad4151a573875 2708 tilanux-installer_1.1~tree20261215205727.808e6839-1+te51fff63.debian.tar.xz
+
+Package: tilanux-plymouth-theme
+Format: 3.0 (quilt)
+Binary: tilanux-plymouth-theme
+Architecture: all
+Version: 1.1~tree20261215205727.b6a1f6a9-1+t181015ca
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-plymouth-theme
+Package-List:
+ tilanux-plymouth-theme deb misc optional arch=all
+Files:
+ 0e9e6401996dda82fa54f6a492d264ec 1180 tilanux-plymouth-theme_1.1~tree20261215205727.b6a1f6a9-1+t181015ca.dsc
+ 230da58475ab9edececd98cfed4d319b 97544 tilanux-plymouth-theme_1.1~tree20261215205727.b6a1f6a9.orig.tar.xz
+ e75bdb1eaa34cd9eb70d8c13daa77ee5 2564 tilanux-plymouth-theme_1.1~tree20261215205727.b6a1f6a9-1+t181015ca.debian.tar.xz
+Checksums-Sha1:
+ cdb2ff7085aad90f7d85591101524f78e4c0e9cb 1180 tilanux-plymouth-theme_1.1~tree20261215205727.b6a1f6a9-1+t181015ca.dsc
+ 12dcce39547059867591b6fb43c189eb0c70d03a 97544 tilanux-plymouth-theme_1.1~tree20261215205727.b6a1f6a9.orig.tar.xz
+ a590f187191f3a07acc2b2d2d1d00b4680cdee3e 2564 tilanux-plymouth-theme_1.1~tree20261215205727.b6a1f6a9-1+t181015ca.debian.tar.xz
+Checksums-Sha256:
+ 7720bf5c82eae2440ff757bc09fa5f5fd7ad1e0cd70b15ed6085ce5f1c65ec98 1180 tilanux-plymouth-theme_1.1~tree20261215205727.b6a1f6a9-1+t181015ca.dsc
+ 1730cbeb57fcb425efc25b2c4722a7580913dc248c8e87c4bef534e388f28b76 97544 tilanux-plymouth-theme_1.1~tree20261215205727.b6a1f6a9.orig.tar.xz
+ f11f62b68aa913952f97d720416d194317b7a9d69c658d100174caaf6bae9192 2564 tilanux-plymouth-theme_1.1~tree20261215205727.b6a1f6a9-1+t181015ca.debian.tar.xz
+Checksums-Sha512:
+ 1e0abe675ee07ca25bb0fc1c0781264ce04b685ad0d54dfa4f1a51fb8752b2bdacbcab26513b7ab64cf1ee0712fa9351c6d677c2bff0d35808a2d7decff44847 1180 tilanux-plymouth-theme_1.1~tree20261215205727.b6a1f6a9-1+t181015ca.dsc
+ b81adb17a668fe3488cf512f36d983337e57ee3b3fe50c1b1d2c0a9c425627c8ba9ccd51bbd5711fd08c803b3fde0c728a6d0166fa1b141a34edee073c69c616 97544 tilanux-plymouth-theme_1.1~tree20261215205727.b6a1f6a9.orig.tar.xz
+ ffbfcf74f2437b03a786fd8260b9ed94c0c113f8a1f19934fa9d694c9b85bb638a195b271f6b78f23bc9e912b47c527a2bae07b5c1e168293a6c89d3dcbabad3 2564 tilanux-plymouth-theme_1.1~tree20261215205727.b6a1f6a9-1+t181015ca.debian.tar.xz
+
+Package: tilanux-preview
+Format: 3.0 (quilt)
+Binary: tilanux-preview
+Architecture: any
+Version: 1.0~tree20261215205727.71502177-1+t48ac26fe
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, debhelper-compat (= 13), tilanux-ui-dev, tilanux-framework-dev (>= 2.0~), gettext, libpng-dev, pkg-config
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-preview
+Package-List:
+ tilanux-preview deb graphics optional arch=any
+Files:
+ 1ef52b2e353e4c6df5b9eafd495fae3c 1210 tilanux-preview_1.0~tree20261215205727.71502177-1+t48ac26fe.dsc
+ 4ced80b0700195188a8e807b1acd86c3 91432 tilanux-preview_1.0~tree20261215205727.71502177.orig.tar.xz
+ ea189f5ad60b58b7efdc549b15bd24f4 2280 tilanux-preview_1.0~tree20261215205727.71502177-1+t48ac26fe.debian.tar.xz
+Checksums-Sha1:
+ f15ca6c3b4377eb6091e0ccf5fa0e3baca3fac23 1210 tilanux-preview_1.0~tree20261215205727.71502177-1+t48ac26fe.dsc
+ f60f7d91aa4c85312554281920d0a2cb784949cb 91432 tilanux-preview_1.0~tree20261215205727.71502177.orig.tar.xz
+ 5fe86d61acacc0a7328c80eae43ddbd0a7aa23ae 2280 tilanux-preview_1.0~tree20261215205727.71502177-1+t48ac26fe.debian.tar.xz
+Checksums-Sha256:
+ d3d0fbeab919daec14547ac9022814f2460c4945d1a35a4dde4c95d569b491b9 1210 tilanux-preview_1.0~tree20261215205727.71502177-1+t48ac26fe.dsc
+ f716fed25c39776ee80f68a0955cef429dc851c74d0bb85b749c2b527cdfcc3b 91432 tilanux-preview_1.0~tree20261215205727.71502177.orig.tar.xz
+ e8045e67a179e10857c60edc22c4bd6fd68ea8806c1b59368a91e9886f15ea84 2280 tilanux-preview_1.0~tree20261215205727.71502177-1+t48ac26fe.debian.tar.xz
+Checksums-Sha512:
+ 988c17446cdacaac285bffc1e00af256578a1efea3c9c9d229173092f54d5ca74d122553ea87d5e34a067af883923a56bb12c3e3e6cbb3deccb6107ff7ae6197 1210 tilanux-preview_1.0~tree20261215205727.71502177-1+t48ac26fe.dsc
+ a059b90557928445d10703f31fed18e70c9758fa91357f136b7e0b1e2c6a9570c248fbce4bfadd9cf7fb9671ecf8be941a16008f9cb8556b31c7c08d604f83de 91432 tilanux-preview_1.0~tree20261215205727.71502177.orig.tar.xz
+ fca48c373cf95a10a242469b37703ca0c160d1bbcefd1b44a822acbb2443f1b47dd42a9dcf869e8b05b05c3927556dbada94b7a949c17bc27457d579ded64011 2280 tilanux-preview_1.0~tree20261215205727.71502177-1+t48ac26fe.debian.tar.xz
+
+Package: tilanux-protocols
+Format: 3.0 (quilt)
+Binary: tilanux-protocols
+Architecture: all
+Version: 1.0~tree20261215205727.e444b5de-1+t83e3d8a0
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, debhelper-compat (= 13)
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-protocols
+Package-List:
+ tilanux-protocols deb devel optional arch=all
+Files:
+ 54a2de7479f4f2ac0671df33b61a52b2 1143 tilanux-protocols_1.0~tree20261215205727.e444b5de-1+t83e3d8a0.dsc
+ 858e22021377f78b126158f5a66461f9 16644 tilanux-protocols_1.0~tree20261215205727.e444b5de.orig.tar.xz
+ a6977fc08602e5e70e1004d4353c923e 2804 tilanux-protocols_1.0~tree20261215205727.e444b5de-1+t83e3d8a0.debian.tar.xz
+Checksums-Sha1:
+ 7bc5c89fbae33a0e81d22c2a28de5a3f1ca1fdc4 1143 tilanux-protocols_1.0~tree20261215205727.e444b5de-1+t83e3d8a0.dsc
+ efb810de6a77daff71524aba8685583d8423a5dc 16644 tilanux-protocols_1.0~tree20261215205727.e444b5de.orig.tar.xz
+ 6c50f271790f201972f27a3085dfc11b8986cd29 2804 tilanux-protocols_1.0~tree20261215205727.e444b5de-1+t83e3d8a0.debian.tar.xz
+Checksums-Sha256:
+ 92c6eb4e1a0710d28e81da7c4174102d80e2393682a284a9bc4073eaeb69c052 1143 tilanux-protocols_1.0~tree20261215205727.e444b5de-1+t83e3d8a0.dsc
+ 99f2ec34537cbf6b05febc127f012e2082a7624682cc2838de8765ecc25678e8 16644 tilanux-protocols_1.0~tree20261215205727.e444b5de.orig.tar.xz
+ 6e6ce43bb270f15af1092f6fe5e1fccaf9136ad8a6cd73bd4ea2ab9ef144f744 2804 tilanux-protocols_1.0~tree20261215205727.e444b5de-1+t83e3d8a0.debian.tar.xz
+Checksums-Sha512:
+ dcff5d8892b3c72d48daab1027a26998613e679f06801d5c480200f1759ca1f634532318eb81e598920acd68dab7dab80d80874a898c32e4c8c607960adf477c 1143 tilanux-protocols_1.0~tree20261215205727.e444b5de-1+t83e3d8a0.dsc
+ 41ef00af4fb4d3589b38e723c140c3dca7c5407c5d82fb69db54bf6f33a53a1a9f1975a12ba5990be126b21fd57e7428521e1ac4ea60d86e77cfe2140a06bce5 16644 tilanux-protocols_1.0~tree20261215205727.e444b5de.orig.tar.xz
+ 33b6bc4118d1652a409a7bcb909cb77f15e68e8fc2ffdfae5fe63c3b1f57aa118601450045e36f1e45b24b84bc7d08fca465dfa3124b7fad2a5d8dfe8e8c42f8 2804 tilanux-protocols_1.0~tree20261215205727.e444b5de-1+t83e3d8a0.debian.tar.xz
+
+Package: tilanux-qt-plugins
+Format: 3.0 (quilt)
+Binary: tilanux-qt-plugins
+Architecture: any
+Version: 1.0~tree20261215205727.8eb7b3a1-1+t685eafab
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, dbus-daemon <!nocheck>, debhelper-compat (= 13), libheif-dev, libjxl-dev, librsvg2-dev, libwayland-dev, wayland-protocols, pkg-config, qt6-base-dev, qt6-base-private-dev, qt6-declarative-dev, qt6-declarative-private-dev
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-qt-plugins
+Package-List:
+ tilanux-qt-plugins deb devel optional arch=any
+Files:
+ 46a0b28161c9eee99178bd080cb1cbf1 1348 tilanux-qt-plugins_1.0~tree20261215205727.8eb7b3a1-1+t685eafab.dsc
+ 9fa02b6e13727e9c605a08c967af0ab8 35160 tilanux-qt-plugins_1.0~tree20261215205727.8eb7b3a1.orig.tar.xz
+ bd671418c8540324d068cf866b037aba 2244 tilanux-qt-plugins_1.0~tree20261215205727.8eb7b3a1-1+t685eafab.debian.tar.xz
+Checksums-Sha1:
+ cdd4275e95082b199a281cf265771427eda35b31 1348 tilanux-qt-plugins_1.0~tree20261215205727.8eb7b3a1-1+t685eafab.dsc
+ fd98029f94f9615bcf2ba9f7f414ec19465eef6b 35160 tilanux-qt-plugins_1.0~tree20261215205727.8eb7b3a1.orig.tar.xz
+ 30be4934aa6a73539f5a2f831ed182e4bc845811 2244 tilanux-qt-plugins_1.0~tree20261215205727.8eb7b3a1-1+t685eafab.debian.tar.xz
+Checksums-Sha256:
+ 80ace8fe059075e02be9183155a6078f7b0667d5ed93e95ac2360bb2304fee95 1348 tilanux-qt-plugins_1.0~tree20261215205727.8eb7b3a1-1+t685eafab.dsc
+ 60669ca1e0af35c615009629ba00963a9febc52994aabdff66e49d419e021ddc 35160 tilanux-qt-plugins_1.0~tree20261215205727.8eb7b3a1.orig.tar.xz
+ 5de7b68404a64ce0c29dac6f31a5a60e20aca56654096ea1b0b429e50cc9550c 2244 tilanux-qt-plugins_1.0~tree20261215205727.8eb7b3a1-1+t685eafab.debian.tar.xz
+Checksums-Sha512:
+ 95a509819bc334440880bb9e17479835b00eb59f8cf3bf0b2d4f771fa4a760b2856b9df8c29a5689bf4c1d9d4329173f88154849e349b0ee1891d015124b77c1 1348 tilanux-qt-plugins_1.0~tree20261215205727.8eb7b3a1-1+t685eafab.dsc
+ a9b4637d88efc829e10ae91f802d37da06199b9488f8b791affb1fd6adcf0cd223b62bffd62c2322af260a89ca1a19d7939710d3a0778cd1bb1fd6a086bfbda4 35160 tilanux-qt-plugins_1.0~tree20261215205727.8eb7b3a1.orig.tar.xz
+ fe3476d326580f872605c8ab981809ac4f76a89ac20ebc3cf753d3ed6d40ffeeab3dcbd3d52b2e81298612d536f74e870d428c2b6989e015b6774fce369f3fd2 2244 tilanux-qt-plugins_1.0~tree20261215205727.8eb7b3a1-1+t685eafab.debian.tar.xz
+
+Package: tilanux-release
+Format: 3.0 (native)
+Binary: tilanux-release
+Architecture: all
+Version: 0.1.1.20261215205727+teb6b367b
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://tilanux.github.io/
+Directory: pool/trixie-nightly/main/tilanux-release
+Package-List:
+ tilanux-release deb base important arch=all
+Files:
+ f4a700d5796ef97f354444654d257700 704 tilanux-release_0.1.1.20261215205727+teb6b367b.dsc
+ 9f365a741eb1983d57a38fd76fdb39fd 339552 tilanux-release_0.1.1.20261215205727+teb6b367b.tar.xz
+Checksums-Sha1:
+ 263ecfd434a24255977ad48fe7f205393f2f7dcc 704 tilanux-release_0.1.1.20261215205727+teb6b367b.dsc
+ 1d8b19855ec33257cfc68cc920f2bf95f10562cc 339552 tilanux-release_0.1.1.20261215205727+teb6b367b.tar.xz
+Checksums-Sha256:
+ a8e0eecc922c846fce56ff55e91401121b1a3cd9e8f10edd0cada174ca63f1fe 704 tilanux-release_0.1.1.20261215205727+teb6b367b.dsc
+ 541375b1c72a280c05620c67d99d195dcbb4008b0ea5de3ce64ac54e27a762e1 339552 tilanux-release_0.1.1.20261215205727+teb6b367b.tar.xz
+Checksums-Sha512:
+ 605198a8078e3f4acd6f55683108d091076f4846c1afae91c5acef9202de316b74f3bf99fc39d31a319711e83645f22f460b6a4a5999c90d978172cdb4a22ab4 704 tilanux-release_0.1.1.20261215205727+teb6b367b.dsc
+ d9ee30a00f96eb98fe7a57ec5d8c95cf4c209bd6d04feb7663dfd9907d549132591d8412a321ccdac890707dc34501067ab505743a3d33ae04529eea379bc411 339552 tilanux-release_0.1.1.20261215205727+teb6b367b.tar.xz
+
+Package: tilanux-settings
+Format: 3.0 (quilt)
+Binary: tilanux-settings
+Architecture: any
+Version: 1.1~tree20261215205727.cc53a4b3-1+t024a6a3c
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, debhelper-compat (= 13), tilanux-ui-dev, tilanux-framework-dev (>= 2.0~), libicu-dev, libcrypt-dev, libexpat1-dev, libfontconfig-dev, libpipewire-0.3-dev, libspa-0.2-dev, libsystemd-dev, libxcursor-dev, libxkbcommon-dev, pkg-config
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-settings
+Package-List:
+ tilanux-settings deb devel optional arch=any
+Files:
+ a07c09aa72e8dbcac46480bea26334cf 1345 tilanux-settings_1.1~tree20261215205727.cc53a4b3-1+t024a6a3c.dsc
+ cd586cbf19c2c66b71944507054b16ba 613732 tilanux-settings_1.1~tree20261215205727.cc53a4b3.orig.tar.xz
+ 28bef3ab36dbed8bcf3b2d697161e296 2872 tilanux-settings_1.1~tree20261215205727.cc53a4b3-1+t024a6a3c.debian.tar.xz
+Checksums-Sha1:
+ 7747e3e8457a15bb32824d291a8d6f10c36dbd9e 1345 tilanux-settings_1.1~tree20261215205727.cc53a4b3-1+t024a6a3c.dsc
+ f6930ec54367ccb22d635bce3549402f91ebd91e 613732 tilanux-settings_1.1~tree20261215205727.cc53a4b3.orig.tar.xz
+ 415718574eab334c37219dceb86633da0ae23dc7 2872 tilanux-settings_1.1~tree20261215205727.cc53a4b3-1+t024a6a3c.debian.tar.xz
+Checksums-Sha256:
+ 135a5d1a63e3a53a261cf1743c357906bcf8eab53c080a95815e2fe33aa6aa5d 1345 tilanux-settings_1.1~tree20261215205727.cc53a4b3-1+t024a6a3c.dsc
+ aa08ba3afb19e100d2a1f97fe19be6cc18005dc8a4662b1251d60502cb54faad 613732 tilanux-settings_1.1~tree20261215205727.cc53a4b3.orig.tar.xz
+ ddf6c33eaf90ff85eef2bdfe1ce9e6d3e9eb87f92714b7fa4e9bd03811752e4f 2872 tilanux-settings_1.1~tree20261215205727.cc53a4b3-1+t024a6a3c.debian.tar.xz
+Checksums-Sha512:
+ 5f895fdad2824ac0bfa8cdeb3475a3566c6a5edb51d1682831e620451b8537f3abccc8ea628c433a24404eb934018d5abf35879d1c376ae9a9c097b039582717 1345 tilanux-settings_1.1~tree20261215205727.cc53a4b3-1+t024a6a3c.dsc
+ 968ff90e3cb7d88bce405e1fb97f29693e1a677054e190587c390bc281d4327643d3b501b827ca8168b5362e2ae7ecd968286b711d2597c6fe6dd707f8543928 613732 tilanux-settings_1.1~tree20261215205727.cc53a4b3.orig.tar.xz
+ 52764b3a6db994b5c69880a86d48dfafbea579a85572bb08f67a8cdbaa7a7d15b4743343a7d4489b16755c8db7e4453e779dd4118bd032681bbff330adbc86de 2872 tilanux-settings_1.1~tree20261215205727.cc53a4b3-1+t024a6a3c.debian.tar.xz
+
+Package: tilanux-system-information
+Format: 3.0 (quilt)
+Binary: tilanux-system-information
+Architecture: any
+Version: 1.0~tree20261215205727.8d3c503a-1+ta7477afd
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, debhelper-compat (= 13), tilanux-framework-dev (>= 2.0~), tilanux-ui-dev
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-system-information
+Package-List:
+ tilanux-system-information deb utils optional arch=any
+Files:
+ a80e6c8d1017485d3bf2a148fa40917f 1270 tilanux-system-information_1.0~tree20261215205727.8d3c503a-1+ta7477afd.dsc
+ 57a26380c5522606496f091146d02a4e 3816 tilanux-system-information_1.0~tree20261215205727.8d3c503a.orig.tar.xz
+ b46da1f2d07a762ef7e272c6a79dc369 2048 tilanux-system-information_1.0~tree20261215205727.8d3c503a-1+ta7477afd.debian.tar.xz
+Checksums-Sha1:
+ e89c3293e5985af938b98e3ab56cbe2bfe479b03 1270 tilanux-system-information_1.0~tree20261215205727.8d3c503a-1+ta7477afd.dsc
+ 43d2c66823cc1244f8b8935f23078b70e1a1e3ab 3816 tilanux-system-information_1.0~tree20261215205727.8d3c503a.orig.tar.xz
+ 9d7b2d572075c4f01e135628b71ca0267df7fb36 2048 tilanux-system-information_1.0~tree20261215205727.8d3c503a-1+ta7477afd.debian.tar.xz
+Checksums-Sha256:
+ aefec9cd0d9f2b8cbe159d1206400e77512a20b294817bf40190da6f26ec27bd 1270 tilanux-system-information_1.0~tree20261215205727.8d3c503a-1+ta7477afd.dsc
+ f6aad1a4cd0193a37bf60fcfcecf2eca657525db09f6baae71c741071fa46f57 3816 tilanux-system-information_1.0~tree20261215205727.8d3c503a.orig.tar.xz
+ ec05442bc7646e11f4d16e47d0b655221ee1fdc4b98907f1c991fa206470fe1f 2048 tilanux-system-information_1.0~tree20261215205727.8d3c503a-1+ta7477afd.debian.tar.xz
+Checksums-Sha512:
+ 6453f7c26f4294b7f91ace3980483a3bd482d78ce47e7e23fc3a663f85b78bff72fbef6dad921b7f95daaac92fedf9018d5c3fe7130737f678beb385d365a16d 1270 tilanux-system-information_1.0~tree20261215205727.8d3c503a-1+ta7477afd.dsc
+ b53372e0d657a984e837e89ba3b164e3b39e3c587398cd32544a9cf8ab166e7814b790293ffdb30f0194421e4aee7e3bc1c83fa4237c7f46e0b5a1882a7456fc 3816 tilanux-system-information_1.0~tree20261215205727.8d3c503a.orig.tar.xz
+ 426afb2c14f25f935d65d81a78f4de8f86c82921dfd5512752f0b731c9732ab8401ca458cffee6cd27c3f9fbadb063bd729a4ca9014b98566a167c71495be037 2048 tilanux-system-information_1.0~tree20261215205727.8d3c503a-1+ta7477afd.debian.tar.xz
+
+Package: tilanux-system-monitor
+Format: 3.0 (quilt)
+Binary: tilanux-system-monitor
+Architecture: any
+Version: 1.0~tree20261215205727.318b9138-1+te420999c
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, debhelper-compat (= 13), tilanux-ui-dev, tilanux-framework-dev (>= 2.0~), libicu-dev, pkg-config
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-system-monitor
+Package-List:
+ tilanux-system-monitor deb utils optional arch=any
+Files:
+ fa44942f9ea47ce3c5590afca1ae97cf 1261 tilanux-system-monitor_1.0~tree20261215205727.318b9138-1+te420999c.dsc
+ cac40a95c76454f6aa6301fc8fc2686e 71060 tilanux-system-monitor_1.0~tree20261215205727.318b9138.orig.tar.xz
+ be45f11351a433084039dab3ce7a002d 2300 tilanux-system-monitor_1.0~tree20261215205727.318b9138-1+te420999c.debian.tar.xz
+Checksums-Sha1:
+ a0db620067e4b87b84524c9c8cdbdbeede52f2c6 1261 tilanux-system-monitor_1.0~tree20261215205727.318b9138-1+te420999c.dsc
+ 6d957ad8decb3acf3337010e0c3de8b49ef967d2 71060 tilanux-system-monitor_1.0~tree20261215205727.318b9138.orig.tar.xz
+ 65ae61aab76c1d091b3ccc79274c27f4e146a1e3 2300 tilanux-system-monitor_1.0~tree20261215205727.318b9138-1+te420999c.debian.tar.xz
+Checksums-Sha256:
+ ded70b858af92160732211820d99222b02b76bfc560af4014e7e9cd3606b8a55 1261 tilanux-system-monitor_1.0~tree20261215205727.318b9138-1+te420999c.dsc
+ af9e9c66595a6e82352803ff1e8fabe5cbd551a58661158b56da205c365393c1 71060 tilanux-system-monitor_1.0~tree20261215205727.318b9138.orig.tar.xz
+ 7cca02f4db65733a1c58f54c65b355cac323a756cbdbcb467f491cf7f3b51e00 2300 tilanux-system-monitor_1.0~tree20261215205727.318b9138-1+te420999c.debian.tar.xz
+Checksums-Sha512:
+ 804c47ee2abcb422f1e6b303fb211bc432e5cf989726f65b134394ce76a8fcee27236649e212afd8b9b499b9ba4753451f3f0ffc998c94d333df0321ba5ec399 1261 tilanux-system-monitor_1.0~tree20261215205727.318b9138-1+te420999c.dsc
+ 7ae20d6ca4ab0f865e2c1d8aa2d309fc05e7ab5267847ebe60ad271866446d74ff057e7cee1b812a97ca662a1f4aed4bf9cb3c299126eb44a9436f7f3a06cf4a 71060 tilanux-system-monitor_1.0~tree20261215205727.318b9138.orig.tar.xz
+ 50fcddea59d8a5fffbda627692600a2710eb410940742ced8295784f84c17e8f81391fe8853820d34c8eeb9de0cb152d9c3335218aa20e84234a2a70f887822e 2300 tilanux-system-monitor_1.0~tree20261215205727.318b9138-1+te420999c.debian.tar.xz
+
+Package: tilanux-terminal
+Format: 3.0 (quilt)
+Binary: tilanux-terminal
+Architecture: any
+Version: 1.0~tree20261215205727.3fccf438-1+t5ae26ddf
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, debhelper-compat (= 13), tilanux-ui-dev, tilanux-ghostty-vt-dev, libpcre2-dev, libxkbcommon-dev, pkg-config
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-terminal
+Package-List:
+ tilanux-terminal deb devel optional arch=any
+Files:
+ 8be1cc555271433b0597e20ef17f555f 1221 tilanux-terminal_1.0~tree20261215205727.3fccf438-1+t5ae26ddf.dsc
+ e1ac07775cecdc4ffe29b8c754ed3efd 260464 tilanux-terminal_1.0~tree20261215205727.3fccf438.orig.tar.xz
+ 0d2fdfbcb806d774f1c7ec1a2912fda7 2404 tilanux-terminal_1.0~tree20261215205727.3fccf438-1+t5ae26ddf.debian.tar.xz
+Checksums-Sha1:
+ 03410552ee0ec67f9b98935ea5b5eddf4bb77fd6 1221 tilanux-terminal_1.0~tree20261215205727.3fccf438-1+t5ae26ddf.dsc
+ c1d81371c4aa305aacd8fbafd135e1f1a5289f3f 260464 tilanux-terminal_1.0~tree20261215205727.3fccf438.orig.tar.xz
+ 577c5cae2543582b860f33f4ed1da7b6df8830f7 2404 tilanux-terminal_1.0~tree20261215205727.3fccf438-1+t5ae26ddf.debian.tar.xz
+Checksums-Sha256:
+ 35c399f32914bd7c5303a5c23f51fc32dfc8aa367bbad2d05014c56bc1795e44 1221 tilanux-terminal_1.0~tree20261215205727.3fccf438-1+t5ae26ddf.dsc
+ 0d87bb1ffc92852c484f855757b6f1972492d49086dd8877507d6b2d9e25ce23 260464 tilanux-terminal_1.0~tree20261215205727.3fccf438.orig.tar.xz
+ 9e98766363fe9979e7b95f1b70b0affabdd851730f08324f31bc647654e98257 2404 tilanux-terminal_1.0~tree20261215205727.3fccf438-1+t5ae26ddf.debian.tar.xz
+Checksums-Sha512:
+ f3a7e60c49f4abf0862ead5a7c8fdfdefd6f44f92a63f4151f9f26d4a6de57eb0cc6a061457a8950bd0a93de3efbfbacd47f812598a8bcdce30dc69f10aba1e4 1221 tilanux-terminal_1.0~tree20261215205727.3fccf438-1+t5ae26ddf.dsc
+ 3064564d8b330140388b8b0569b693c698da455323282f2ee0dcdcf98b6f0e695875d63044efd6396e74d91a373a4a0ae79f8eaad18e561495f7147beb845e18 260464 tilanux-terminal_1.0~tree20261215205727.3fccf438.orig.tar.xz
+ 15d37e7d152b2cdf2d9d626854e2c8fc5762325408244adc3f7996b679142d95e98a80fed5f3a6c9bcb47b752781f4fa95f74048d69cc149932aaecb154b9cb1 2404 tilanux-terminal_1.0~tree20261215205727.3fccf438-1+t5ae26ddf.debian.tar.xz
+
+Package: tilanux-text-editor
+Format: 3.0 (quilt)
+Binary: tilanux-text-editor
+Architecture: any
+Version: 1.0~tree20261215205727.7b573f10-1+t5179dad4
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, debhelper-compat (= 13), tilanux-ui-dev, libicu-dev, libpcre2-dev, pkg-config
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-text-editor
+Package-List:
+ tilanux-text-editor deb editors optional arch=any
+Files:
+ 533637796b5c5206943d35760b5887e4 1220 tilanux-text-editor_1.0~tree20261215205727.7b573f10-1+t5179dad4.dsc
+ e8e1ebd18139e94640cdbf7e12295b57 299076 tilanux-text-editor_1.0~tree20261215205727.7b573f10.orig.tar.xz
+ 63a09e9e0c1d60b587832c4becefa66c 2276 tilanux-text-editor_1.0~tree20261215205727.7b573f10-1+t5179dad4.debian.tar.xz
+Checksums-Sha1:
+ f8f3b35f76bfc31ac55d9e91f4124c5d8522e791 1220 tilanux-text-editor_1.0~tree20261215205727.7b573f10-1+t5179dad4.dsc
+ 007b33f9752ed62551eefb5f8486cce47767f3ef 299076 tilanux-text-editor_1.0~tree20261215205727.7b573f10.orig.tar.xz
+ 31494a4dbead47e21b9b9bb10ad357fe43e01e56 2276 tilanux-text-editor_1.0~tree20261215205727.7b573f10-1+t5179dad4.debian.tar.xz
+Checksums-Sha256:
+ e1e04beb6c223f0492e47f533df38044b326a667900d77ede6687b9f12fdf4d6 1220 tilanux-text-editor_1.0~tree20261215205727.7b573f10-1+t5179dad4.dsc
+ 7f8ef1cbdc42faf54d61f8dc0b149d3e820e83c60133a3ca34c50d5b486d434d 299076 tilanux-text-editor_1.0~tree20261215205727.7b573f10.orig.tar.xz
+ 88c51b8ed29649989d14ceb10343a0d88d6ee4ba712ee68d59a6a85fa6bc3ddf 2276 tilanux-text-editor_1.0~tree20261215205727.7b573f10-1+t5179dad4.debian.tar.xz
+Checksums-Sha512:
+ c005fc6664939de0aa6111c8bf113a63c005329b16d5d11a6ec1e0721a40750507cca6b3ff0ec3cc069d4a93d1368496962edd2eafa23796b12d1dc8304b7efc 1220 tilanux-text-editor_1.0~tree20261215205727.7b573f10-1+t5179dad4.dsc
+ b8e2b7c452ab5476b7b85573b36c981324c482d0792639667160cde441ce3cf8e1c7fff98a98ade44c4bad0627162514499ada579c145a87248d567f752996dc 299076 tilanux-text-editor_1.0~tree20261215205727.7b573f10.orig.tar.xz
+ a7c29f86377401921a61177ac190bb0fe8670b6445ee4ce3117676fafc298853b7f32fa6a605e4d9136fa5f5e004b47f18f0acf32f4b526a8442aa3b6d20ad5e 2276 tilanux-text-editor_1.0~tree20261215205727.7b573f10-1+t5179dad4.debian.tar.xz
+
+Package: tilanux-toolkit
+Format: 3.0 (quilt)
+Binary: tilanux-toolkit, tilanux-ui1, tilanux-ui-dev, tilanux-platform-dev
+Architecture: any
+Version: 2.0~tree20261215205727.f8f87efc-1+t21e5be30
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: tilanux-protocols, tilanux-foundation-dev, cmake, debhelper-compat (= 13), clang, generate-ninja, ninja-build, python3, pkg-config, libwayland-bin, libwayland-dev (>= 1.23), wayland-protocols (>= 1.39), libegl-dev, libgles-dev, libxkbcommon-dev, libsystemd-dev, libfontconfig-dev, libfreetype-dev, libharfbuzz-dev, libicu-dev, libpng-dev, libjpeg-dev, zlib1g-dev, libexpat1-dev, libwebp-dev, libtiff-dev, libheif-dev, libjxl-dev
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-toolkit
+Package-List:
+ tilanux-platform-dev deb libdevel optional arch=any
+ tilanux-toolkit deb oldlibs optional arch=any
+ tilanux-ui-dev deb libdevel optional arch=any
+ tilanux-ui1 deb libs optional arch=any
+Files:
+ c88884c88567776df84b9d0984cecf98 1725 tilanux-toolkit_2.0~tree20261215205727.f8f87efc-1+t21e5be30.dsc
+ 4cefac9b24bb1ae1e37fca5e767de36c 19026376 tilanux-toolkit_2.0~tree20261215205727.f8f87efc.orig.tar.xz
+ 366ccd02e63f117798e4b65084b08402 3884 tilanux-toolkit_2.0~tree20261215205727.f8f87efc-1+t21e5be30.debian.tar.xz
+Checksums-Sha1:
+ 70da651ef7bd074b668d4261ae780def286e548b 1725 tilanux-toolkit_2.0~tree20261215205727.f8f87efc-1+t21e5be30.dsc
+ 2e5192b839a9844b2f39f1b469d8358f5aadca8f 19026376 tilanux-toolkit_2.0~tree20261215205727.f8f87efc.orig.tar.xz
+ 3d8f5af929b9db6e989c085ec6ac5f282c8f1460 3884 tilanux-toolkit_2.0~tree20261215205727.f8f87efc-1+t21e5be30.debian.tar.xz
+Checksums-Sha256:
+ 8e28adadc3d3d8b1208974b687fb2e9b4db09e32b80afd232b49bd436d12ebb4 1725 tilanux-toolkit_2.0~tree20261215205727.f8f87efc-1+t21e5be30.dsc
+ 8c2b92c7a0f8ae7e3102931cf020371a273db559e7450405996a9e181cad0fb8 19026376 tilanux-toolkit_2.0~tree20261215205727.f8f87efc.orig.tar.xz
+ f6a7d6f9815cf1827c13fcf70b9f6af71baa5621f6cb21e49d847006f4990a91 3884 tilanux-toolkit_2.0~tree20261215205727.f8f87efc-1+t21e5be30.debian.tar.xz
+Checksums-Sha512:
+ 3e43394a27489babb09cf03ebf3c43dbbbf8977e4ec453cf9e39443712315d8b018f4f3a4a2e79b2328763469cffa73c8fc59b663cb012db184726868788c520 1725 tilanux-toolkit_2.0~tree20261215205727.f8f87efc-1+t21e5be30.dsc
+ 39a62e108830c6782fc2ea04bb8fcc1670393f0c7e73e1cfc538f07d907a1ff4e8594abe3730e0a2648bcbf1e20a8d6f0bed79bac42058141522e8695b0be83c 19026376 tilanux-toolkit_2.0~tree20261215205727.f8f87efc.orig.tar.xz
+ b9ade4189518a6637827d1d74e8ca836a1602613cf81853c33a6f23c9714156aaaf14febaede5e296ce5e5126243fa3f72c1f08f6cd7fc1e4d1871e540a44a47 3884 tilanux-toolkit_2.0~tree20261215205727.f8f87efc-1+t21e5be30.debian.tar.xz
+
+Package: tilanux-video-player
+Format: 3.0 (quilt)
+Binary: tilanux-video-player
+Architecture: any
+Version: 1.0~tree20261215205727.55984b4c-1+t4529b3cd
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, debhelper-compat (= 13), tilanux-ui-dev, libicu-dev, libmpv-dev (>= 0.35), pkg-config
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-video-player
+Package-List:
+ tilanux-video-player deb video optional arch=any
+Files:
+ 47ac8d6563d83bab028b42e27f23cc9f 1238 tilanux-video-player_1.0~tree20261215205727.55984b4c-1+t4529b3cd.dsc
+ e5f2b8a4cbde932f9a5f237293507780 2147036 tilanux-video-player_1.0~tree20261215205727.55984b4c.orig.tar.xz
+ be1f237af572d09575037453a9cbd379 2288 tilanux-video-player_1.0~tree20261215205727.55984b4c-1+t4529b3cd.debian.tar.xz
+Checksums-Sha1:
+ dc86836615f169dd6465d586ebaf3cff38ec0a67 1238 tilanux-video-player_1.0~tree20261215205727.55984b4c-1+t4529b3cd.dsc
+ 1aa1e942b1c5b5edd7793a0ad06415207414d6d0 2147036 tilanux-video-player_1.0~tree20261215205727.55984b4c.orig.tar.xz
+ bc296824f50a47862b82da56aad4011c09d4bb43 2288 tilanux-video-player_1.0~tree20261215205727.55984b4c-1+t4529b3cd.debian.tar.xz
+Checksums-Sha256:
+ e312485733a0d81aff4ffdf1206b8ceed5281d2c66ab87fbfa4fc5a775693154 1238 tilanux-video-player_1.0~tree20261215205727.55984b4c-1+t4529b3cd.dsc
+ 9e20c23f49fbe00416a64b1f02cc03d51ac8f8209fce5e6ab2ff5d0bb848e5e0 2147036 tilanux-video-player_1.0~tree20261215205727.55984b4c.orig.tar.xz
+ c5585869b23e63e0d1cb5ddb5c5a93788ea99aa6712f42639a78a195692ba0d7 2288 tilanux-video-player_1.0~tree20261215205727.55984b4c-1+t4529b3cd.debian.tar.xz
+Checksums-Sha512:
+ be1b93904f7efc3a9d8d187889e28040eb84e092eafbf9f4ee546aaf2f487bd87ef019abdfc9f8c49e5e656775855bb2deea01f825e051628ffa5b3dbc30d3b8 1238 tilanux-video-player_1.0~tree20261215205727.55984b4c-1+t4529b3cd.dsc
+ 505aba36bf005b46f68a0ad5ea970853f82c844a9cee39ffadffc362d66f780505605dfaa63d64b9616ac86063b38d45778240d711b59360a51d530665a9be94 2147036 tilanux-video-player_1.0~tree20261215205727.55984b4c.orig.tar.xz
+ f69e6d7fe8030e18a27a606986a055d6bf6cdbb9e38f2fa0cc1f194ce2fa610913006fac15a8a932853c683a99002d2e81149505c9d7c90585b013f16d833e41 2288 tilanux-video-player_1.0~tree20261215205727.55984b4c-1+t4529b3cd.debian.tar.xz
+
+Package: tilanux-wallpapers
+Format: 3.0 (quilt)
+Binary: tilanux-wallpapers
+Architecture: all
+Version: 1.0~tree20261215205727.e57bebff-1+t6ad4837c
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, debhelper-compat (= 13)
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/tilanux-wallpapers
+Package-List:
+ tilanux-wallpapers deb devel optional arch=all
+Files:
+ f446a2d4a860d763fe7d0ed9b6f63248 1161 tilanux-wallpapers_1.0~tree20261215205727.e57bebff-1+t6ad4837c.dsc
+ e0610425cd0c4eb1630b2bc8cd05b4d3 43121504 tilanux-wallpapers_1.0~tree20261215205727.e57bebff.orig.tar.xz
+ 23113810a28c0a62104825ac6b258f37 2852 tilanux-wallpapers_1.0~tree20261215205727.e57bebff-1+t6ad4837c.debian.tar.xz
+Checksums-Sha1:
+ e5a3779fcf6e4ee11065cb233792eeec5253abd8 1161 tilanux-wallpapers_1.0~tree20261215205727.e57bebff-1+t6ad4837c.dsc
+ 2381afcb7b8e229fceb6fcde212351c8b7dc0aa4 43121504 tilanux-wallpapers_1.0~tree20261215205727.e57bebff.orig.tar.xz
+ 9ff8eb0c6dcbebf8c111f1567d1c1926e7f89a13 2852 tilanux-wallpapers_1.0~tree20261215205727.e57bebff-1+t6ad4837c.debian.tar.xz
+Checksums-Sha256:
+ 4855b0968c690f6cb1a40a380d775678ecc3c3cd74b361f402d616de0d9178da 1161 tilanux-wallpapers_1.0~tree20261215205727.e57bebff-1+t6ad4837c.dsc
+ 206db9bf8714fca29df6ea98fbb1c7b665c764cd54c2fcb1bc96c75c6020d238 43121504 tilanux-wallpapers_1.0~tree20261215205727.e57bebff.orig.tar.xz
+ 358f4c6992b27fac935ab4c5faba28486d8489fb34f8b08fc45fbfd9863b7755 2852 tilanux-wallpapers_1.0~tree20261215205727.e57bebff-1+t6ad4837c.debian.tar.xz
+Checksums-Sha512:
+ c10b730c16f3d2b6f042893a2a950501dac2c2341a2e59911b4b415bef56a33ae6828c642fd4fdde336215ab16b41d79a4bcdc80bc4a90f5f928bc26946ed7dd 1161 tilanux-wallpapers_1.0~tree20261215205727.e57bebff-1+t6ad4837c.dsc
+ a3b8bd2a41cbb46256925c25d61f43dbbf5546b8d066f4bf356de8c0c58d30cdc6ba4a6b9e20ec43308d8db5f8ddcb3ecd7311cfa9fe970aedec2e3d4a4021cd 43121504 tilanux-wallpapers_1.0~tree20261215205727.e57bebff.orig.tar.xz
+ 1a71bd658ec44d5072d24fc6411c0634c26599858e864f1617b86fcc3ec2d098c0b69523a9ba05fb6fbeb335b214fc6d33ec3426ab8198da458e2975c3103a7f 2852 tilanux-wallpapers_1.0~tree20261215205727.e57bebff-1+t6ad4837c.debian.tar.xz
+
+Package: xdg-desktop-portal-tilanux
+Format: 3.0 (quilt)
+Binary: xdg-desktop-portal-tilanux
+Architecture: any
+Version: 1.0~tree20261215205727.669cc245-1+tb38f5d0c
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Standards-Version: 4.7.2
+Build-Depends: cmake, debhelper-compat (= 13), tilanux-foundation-dev, pkg-config, libwayland-bin, libwayland-dev, wayland-protocols (>= 1.39), libdrm-dev, libgbm-dev, libpipewire-0.3-dev, libsystemd-dev
+Homepage: https://github.com/Tilanux/tilanux
+Directory: pool/trixie-nightly/main/xdg-desktop-portal-tilanux
+Package-List:
+ xdg-desktop-portal-tilanux deb x11 optional arch=any
+Files:
+ 8e96f8d44352d360b916f25f89f6a59a 1380 xdg-desktop-portal-tilanux_1.0~tree20261215205727.669cc245-1+tb38f5d0c.dsc
+ 5fa2af742e1c9867455021da64e35fb1 37936 xdg-desktop-portal-tilanux_1.0~tree20261215205727.669cc245.orig.tar.xz
+ 0c8425fc7d460f9c79b61bf48238db67 2572 xdg-desktop-portal-tilanux_1.0~tree20261215205727.669cc245-1+tb38f5d0c.debian.tar.xz
+Checksums-Sha1:
+ e7f706dbcbb78f5f1c540ed3430f077b2898b8f0 1380 xdg-desktop-portal-tilanux_1.0~tree20261215205727.669cc245-1+tb38f5d0c.dsc
+ f16381bb2d6c0bd5f5d5720c97ee09c4b33c2a39 37936 xdg-desktop-portal-tilanux_1.0~tree20261215205727.669cc245.orig.tar.xz
+ e185cf26dcedf4bcc334b5957fa4866bd5fd14f2 2572 xdg-desktop-portal-tilanux_1.0~tree20261215205727.669cc245-1+tb38f5d0c.debian.tar.xz
+Checksums-Sha256:
+ bf9fa62d1477f0e277d322ddfbe91c762b37c866d59d94e565a8a056ad7bfa4b 1380 xdg-desktop-portal-tilanux_1.0~tree20261215205727.669cc245-1+tb38f5d0c.dsc
+ a3c7dd4067971f9d4663332f65cdd28064eac6402991fa49d29e4e32f67936f3 37936 xdg-desktop-portal-tilanux_1.0~tree20261215205727.669cc245.orig.tar.xz
+ 75370cfad6393ba06d645c1e3ecf155dfd2fc8648f8617388e9e10cc23e783b2 2572 xdg-desktop-portal-tilanux_1.0~tree20261215205727.669cc245-1+tb38f5d0c.debian.tar.xz
+Checksums-Sha512:
+ 5616faef7310cb567b5d6522a998401982c14ab30d3ab6e4d6a1f9ae7e0ef15f9fdf48d1a793d19c7ec83b86fdbcac5c7231526390d213d71aa9deeebcd94d96 1380 xdg-desktop-portal-tilanux_1.0~tree20261215205727.669cc245-1+tb38f5d0c.dsc
+ 7c329fbe67b68bef09f0b38f1deb138576774573db7e5e138b2f85695bc89206f1fe690d89cb97a9ade4a1afc96b8a202a7eadb346b1f728434601522c57bf4e 37936 xdg-desktop-portal-tilanux_1.0~tree20261215205727.669cc245.orig.tar.xz
+ 561246a0c276e3377ca384c9e2ec081e82ef11149e937bba50a1d650a0c159574efd41c614fb8988b407f46cf8074a8826cd449d5af71bcbbe961fc42dc14dc1 2572 xdg-desktop-portal-tilanux_1.0~tree20261215205727.669cc245-1+tb38f5d0c.debian.tar.xz
+

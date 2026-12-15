@@ -1,0 +1,774 @@
+Package: tilanux-archive-keyring
+Architecture: all
+Version: 1.1.20261215205727+tcb038327
+Priority: important
+Section: misc
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 12
+Conflicts: titanium-archive-keyring
+Replaces: titanium-archive-keyring
+Filename: pool/trixie-nightly/main/tilanux-archive-keyring/tilanux-archive-keyring_1.1.20261215205727+tcb038327_all.deb
+Size: 3120
+MD5sum: 497d58a685b334244ba1a70f231c92e0
+SHA1: 14173ff144a98e564ca6a69b82d5e5a19ac34ed1
+SHA256: 015469bbc709bc363afe0ee9ca276b18b17f91a562553cf70110bad0bb19da32
+SHA512: 1deacc7e56a7bb91e3a5d23430be2f8e5d35808e89d4b5f7300f1429428e22a23192bcf879507c17795bdea8cbe73988356c6faa957c637386e85d163204fffb
+Homepage: https://tilanux.github.io/
+Description: Tilanux archive signing key
+ The public signing key of Tilanux's APT repository, installed under
+ /usr/share/keyrings/tilanux-archive-keyring.gpg. The archive's sources
+ entry names this file in its Signed-By option, so the repository's
+ InRelease metadata and packages are always verified against it.
+
+Package: tilanux-calculator
+Architecture: amd64
+Version: 1.0~tree20261215205727.b97a563b-1+tf16dad56
+Priority: optional
+Section: utils
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 248
+Depends: tilanux-ui1 (>= 2.0~tree20261215205727.f8f87efc), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 14), tilanux-foundation (>= 1.0~tree20261215205727.a557bbfe)
+Conflicts: titanium-calculator
+Replaces: titanium-calculator
+Filename: pool/trixie-nightly/main/tilanux-calculator/tilanux-calculator_1.0~tree20261215205727.b97a563b-1+tf16dad56_amd64.deb
+Size: 64616
+MD5sum: 12156b7fb9cc0828cfff3f6b2b199539
+SHA1: 230f7af613dc85a0a336b0b295191fedbf44b74c
+SHA256: 2ad30c855d8fb21fa911e5575dd0fdf1a5c8bb349efbc88ef291a7535e8cf386
+SHA512: e7fd85ff53faa634de8edd3a48f6ace5a8d1743b560463f18df4fdd92620955963bfb07092ab3ab3fe64f2fddfc8ab6844e2f2e06fbe0ee729a472a095e0330f
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux Calculator
+
+Package: tilanux-calendar
+Architecture: amd64
+Version: 1.0~tree20261215205727.44037812-1+t6a5805e3
+Priority: optional
+Section: utils
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 2106
+Depends: tilanux-ui1 (>= 2.0~tree20261215205727.f8f87efc), libc6 (>= 2.38), libcurl4t64 (>= 7.16.2), libgcc-s1 (>= 3.0), libical3t64 (>= 3.0.0), libicu76 (>= 76.1-1~), libstdc++6 (>= 14), tilanux-foundation (>= 1.0~tree20261215205727.a557bbfe)
+Conflicts: titanium-calendar
+Replaces: titanium-calendar
+Filename: pool/trixie-nightly/main/tilanux-calendar/tilanux-calendar_1.0~tree20261215205727.44037812-1+t6a5805e3_amd64.deb
+Size: 532460
+MD5sum: 6b7fa4fba885acec85076ca13e095b79
+SHA1: 319102778b76ec6826e7e053910843b97746101c
+SHA256: 1be24abe8955ab66f179a8316541f79df8635859b45d9ad1107db432a1e21760
+SHA512: 255544da8cc8579729f6de06d9bcfd43fbf7d1a25e7405e191c5146ec61d15c8157d4d7a11e1b3468fd3d1fd56583348f47823a60e11b7fedaca922bfa921b4d
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux Calendar
+
+Package: tilanux-clock
+Architecture: amd64
+Version: 1.0~tree20261215205727.05e06687-1+t3faae21e
+Priority: optional
+Section: utils
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 1341
+Depends: tilanux-ui1 (>= 2.0~tree20261215205727.f8f87efc), tzdata, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libicu76 (>= 76.1-1~), libpipewire-0.3-0t64 (>= 0.3.1), libstdc++6 (>= 14), tilanux-foundation (>= 1.0~tree20261215205727.a557bbfe)
+Conflicts: titanium-clock
+Replaces: titanium-clock
+Filename: pool/trixie-nightly/main/tilanux-clock/tilanux-clock_1.0~tree20261215205727.05e06687-1+t3faae21e_amd64.deb
+Size: 366496
+MD5sum: ef935a39fbbc5c0c9b32ce8adf2cf034
+SHA1: b53a9e5dbad44d880dd2ac7353c7724162f4fa97
+SHA256: fd3a3ad57d242526c63c7f40c7f7d04183f9006d1969b47d5facbf8e8427669d
+SHA512: 75a2b7a8725998cb5d415c1b43feed50c9d5cfdfc3f8759b59aa53f6223c3818eed7e7c4c6c5785cff188fad42c4a10ec6225e4551aa522dd593833a81e73093
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux Clock
+ World clock, alarms, stopwatch and timers. Alarms and timers ring from
+ tilanux-clock-alarms, a small service started with the session, while the
+ window is closed.
+
+Package: tilanux-compositor
+Architecture: amd64
+Version: 1.0~tree20261215205727.7ec65dae-1+tb3432b83
+Priority: optional
+Section: x11
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 10465
+Depends: tilanux-ui1 (>= 2.0~tree20261215205727.f8f87efc), tilanux-framework (>= 2.0~tree20261215205727.bc85e744), libc6 (>= 2.38), libdrm2 (>= 2.4.119), libegl1, libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.2.1), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.3), libgles2, libglib2.0-0t64 (>= 2.12.0), libgstreamer-plugins-base1.0-0 (>= 1.24), libgstreamer1.0-0 (>= 1.24), libharfbuzz0b (>= 1.2.6), libicu76 (>= 76.1-1~), libinput10 (>= 1.23.0), libpam0g (>= 0.99.7.1), libpipewire-0.3-0t64 (>= 0.3.6), libseat1 (>= 0.5.0), libstdc++6 (>= 14), libudev1 (>= 183), libwayland-client0 (>= 1.23), libwayland-server0 (>= 1.23.0), libxcb-composite0, libxcb-shape0, libxcb-sync1, libxcb-xfixes0, libxcb1 (>= 1.8), libxkbcommon0 (>= 1.0.0), tilanux-foundation (>= 1.0~tree20261215205727.a557bbfe)
+Recommends: appmenu-gtk3-module, xwayland, pipewire-bin, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, va-driver-all
+Conflicts: titanium-compositor
+Replaces: titanium-compositor
+Filename: pool/trixie-nightly/main/tilanux-compositor/tilanux-compositor_1.0~tree20261215205727.7ec65dae-1+tb3432b83_amd64.deb
+Size: 3054388
+MD5sum: 7b6fb30491591dccc7a1369448fea855
+SHA1: c4428d71298cb3e7aedf7551450f5d3d564e6959
+SHA256: 6e2cbed439e0ac09b594bbce9513f2abde2792df60d85e6f4e0c106830dd98e8
+SHA512: c789f7edd5866ad51c045ada0eb9025ad688b6f86a5fb52c983b237537a46ba5f5a8a9b5822e857c988cffa5e509933813ffa3eefb02c7c5b87b1b0dc7ab2e71
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux Wayland compositor and desktop shell
+ The Tilanux desktop's display server: DRM/KMS output, input, window
+ management, server-side decorations, animations and the lock screen, with
+ the menu bar, dock, launcher, notifications and screen capture built in.
+ X11 applications run through Xwayland when it is installed.
+ .
+ Motion wallpapers are decoded in hardware by a separate helper process
+ through the system's GStreamer and its VA-API plugin. va-driver-all brings
+ the VA-API drivers of every GPU family Debian supports (Intel's media
+ driver for Gen12 and later, i965 for older Intel, Mesa for AMD and
+ others); without them, or without a hardware AV1 decoder, the
+ wallpaper's still poster shows.
+
+Package: tilanux-computer-use
+Architecture: amd64
+Version: 1.0~tree20261215205727.fd13d4d5-1+t0938bc32
+Priority: optional
+Section: utils
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 1514
+Depends: tilanux-compositor, libc6 (>= 2.39), libgcc-s1 (>= 4.2)
+Conflicts: titanium-computer-use
+Replaces: titanium-computer-use
+Filename: pool/trixie-nightly/main/tilanux-computer-use/tilanux-computer-use_1.0~tree20261215205727.fd13d4d5-1+t0938bc32_amd64.deb
+Size: 500856
+MD5sum: 9e6b77d35f1c44f7166c93f09f281b3e
+SHA1: 7e1ad5a874cbfdd6c47aac7d2a736565c4c9c492
+SHA256: fcfdcb4b0ab41fdda4da2557de50e7ce86985d80e6a9666e677d369705fe28dc
+SHA512: 845b5ea68be1bb980b4b39779da26a3bda3aca2020dad9ace4724b8aa2c3de04b57f4cec57d06466da9f190c562649ca4c94a92bae200ff5a55f7e3ebd52f820
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux desktop control for agent apps
+ An MCP server that lets agent apps see the Tilanux desktop and use its
+ pointer and keyboard once the user allows it. The compositor asks the user
+ for consent and can stop the agent at any time.
+
+Package: tilanux-core
+Architecture: amd64
+Version: 1.0~tree20261215205727.efba0215-1+t2c9e536d
+Priority: optional
+Section: devel
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 3731
+Depends: accountsservice, acl, packagekit, polkitd, gsettings-desktop-schemas, tilanux-ui1 (>= 2.0~tree20261215205727.f8f87efc), tilanux-framework (>= 2.0~tree20261215205727.bc85e744), libavcodec61 (>= 7:7.1.6), libavformat61 (>= 7:7.1.6), libavutil59 (>= 7:7.1.6), libc6 (>= 2.38), libfontconfig1 (>= 2.12.6), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.3), libicu76 (>= 76.1-1~), libpipewire-0.3-0t64 (>= 0.3.6), libstdc++6 (>= 14), libswscale8 (>= 7:7.1.6), libsystemd0 (>= 239), libva2 (>= 1.7.3), libwayland-client0 (>= 1.20.0), tilanux-foundation (>= 1.0~tree20261215205727.a557bbfe)
+Recommends: va-driver-all | va-driver, systemd-coredump
+Conflicts: titanium-core
+Replaces: titanium-core
+Filename: pool/trixie-nightly/main/tilanux-core/tilanux-core_1.0~tree20261215205727.efba0215-1+t2c9e536d_amd64.deb
+Size: 880904
+MD5sum: 940b8b12fcace21063899691838ca596
+SHA1: aab085d4a25741a2888db5136a759b81d1a3143f
+SHA256: 1bd91b4c0be974cebe0a113c18a116fe73604e7e89bb786cc7efca24dc5d47b7
+SHA512: f090fe9473e625b38e3844562c0f705dc56d31e37c79b4178fa78af53ed1d987f755e3ebedea61e8343c4cc4d8ffaa31aebf560434e2ae0cba0c1ae36aacf922
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux System Components
+
+Package: tilanux-desktop
+Architecture: all
+Version: 1.3.20261215205727+tcb806874
+Priority: optional
+Section: oldlibs
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 10
+Depends: tilanux-system (= 1.3.20261215205727+tcb806874)
+Filename: pool/trixie-nightly/main/tilanux-desktop/tilanux-desktop_1.3.20261215205727+tcb806874_all.deb
+Size: 2944
+MD5sum: e426c97bf00c9248a7a1005d40721724
+SHA1: 2b5e4be9dccf6627c59a790d5901ef781beeb565
+SHA256: 1ba1bc6dd7e357e183714d92036b81fc9fa1a5e80b9933be0d8fcb070d62ca79
+SHA512: 533a3871e685714308231dbcdfe8a5ea4842cb15042d522fead2cc392baccf5f0c2152b4c609b2d835f79c48f0744c76ad28d2eafe4e9fbe34676e0ba16dee26
+Homepage: https://github.com/Tilanux/tilanux
+Description: Transitional package for the Tilanux system
+ Existing installations acquire the coordinated system package on upgrade.
+
+Package: tilanux-system
+Architecture: all
+Version: 1.3.20261215205727+tcb806874
+Priority: optional
+Section: metapackages
+Source: tilanux-desktop
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 29
+Depends: tilanux-archive-keyring (= 1.1.20261215205727+tcb038327), tilanux-calculator (= 1.0~tree20261215205727.b97a563b-1+tf16dad56), tilanux-calendar (= 1.0~tree20261215205727.44037812-1+t6a5805e3), tilanux-clock (= 1.0~tree20261215205727.05e06687-1+t3faae21e), tilanux-compositor (= 1.0~tree20261215205727.7ec65dae-1+tb3432b83), tilanux-core (= 1.0~tree20261215205727.efba0215-1+t2c9e536d), tilanux-disk-utility (= 1.0~tree20261215205727.ee92eace-1+t23eb72a9), tilanux-dm (= 1.0~tree20261215205727.406ef6ec-1+tb50f780a), tilanux-filemanager (= 1.1~tree20261215205727.7ddd17f0-1+t5e5c2a91), tilanux-framework (= 2.0~tree20261215205727.bc85e744-1+t63235800), tilanux-foundation (= 1.0~tree20261215205727.a557bbfe-1+t4e16ee2e), tilanux-file-services (= 1.0~tree20261215205727.3ac487b1-1+t7ee7e242), tilanux-icon-theme (= 1.0~tree20261215205727.191c219d-1+ta22cc654), tilanux-plymouth-theme (= 1.1~tree20261215205727.b6a1f6a9-1+t181015ca), tilanux-preview (= 1.0~tree20261215205727.71502177-1+t48ac26fe), tilanux-qt-plugins (= 1.0~tree20261215205727.8eb7b3a1-1+t685eafab), tilanux-release (= 0.1.1.20261215205727+teb6b367b), appstream, flatpak, packagekit, tilanux-settings (= 1.1~tree20261215205727.cc53a4b3-1+t024a6a3c), tilanux-system-monitor (= 1.0~tree20261215205727.318b9138-1+te420999c), tilanux-system-information (= 1.0~tree20261215205727.8d3c503a-1+ta7477afd), tilanux-terminal (= 1.0~tree20261215205727.3fccf438-1+t5ae26ddf), tilanux-text-editor (= 1.0~tree20261215205727.7b573f10-1+t5179dad4), tilanux-ui1 (= 2.0~tree20261215205727.f8f87efc-1+t21e5be30), tilanux-video-player (= 1.0~tree20261215205727.55984b4c-1+t4529b3cd), tilanux-wallpapers (= 1.0~tree20261215205727.e57bebff-1+t6ad4837c), sound-theme-freedesktop, xdg-desktop-portal-tilanux (= 1.0~tree20261215205727.669cc245-1+tb38f5d0c)
+Recommends: firefox-esr, fonts-inter, fonts-noto-cjk, fonts-noto-color-emoji, fonts-noto-core, fonts-noto-mono, tilanux-computer-use
+Conflicts: titanium-desktop
+Breaks: tilanux-desktop (<< 1.3)
+Replaces: tilanux-desktop (<< 1.3), tilanux-store, titanium-desktop
+Filename: pool/trixie-nightly/main/tilanux-desktop/tilanux-system_1.3.20261215205727+tcb806874_all.deb
+Size: 7820
+MD5sum: 20249a5eb951ad20709f3a1b967934f9
+SHA1: ae205956131fda3ad6d63764ab350818188177f4
+SHA256: 3e7e65b618ded1896009f54199186bf4473930b05892d1e7977e25c0d612b9e4
+SHA512: 88bf50bb3e6b1a376b997f8d9a98037d2a7604bf4ad1110cd40cf3854c12d8bdf2530b5862f59f2b7a8ae3255c884165b4d32f7a56740a18d6c98e1fce30b6b5
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux system
+ This metapackage installs the complete Tilanux desktop: the compositor and
+ shell, the display manager, the system components and the applications.
+ The web browser (Firefox ESR) and the agent-control server are recommended,
+ not required: they ship preinstalled on the ISO, and each can be removed
+ on its own without taking the desktop with it.
+ It also makes Firefox show its menus in the global menu bar by default.
+
+Package: tilanux-disk-utility
+Architecture: amd64
+Version: 1.0~tree20261215205727.ee92eace-1+t23eb72a9
+Priority: optional
+Section: utils
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 2953
+Depends: tilanux-ui1 (>= 2.0~tree20261215205727.f8f87efc), btrfs-progs, dosfstools, e2fsprogs, exfatprogs, ntfs-3g, polkitd, udisks2, xfsprogs, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libstdc++6 (>= 14), tilanux-foundation (>= 1.0~tree20261215205727.a557bbfe)
+Conflicts: titanium-disk-utility
+Replaces: titanium-disk-utility
+Filename: pool/trixie-nightly/main/tilanux-disk-utility/tilanux-disk-utility_1.0~tree20261215205727.ee92eace-1+t23eb72a9_amd64.deb
+Size: 751812
+MD5sum: 92991072518a621c0e526a75daed9019
+SHA1: e0be1e3069784e079173659dcb445a64cf1aed04
+SHA256: b799e1f38fb33bdb15bd04ad13c9ea8ce8260c88f449fd441829a58ba566dc04
+SHA512: f8f554e3860d0f153c78ea151f7304f3f1797dacfe436adcf82959951c521975f00fdb6ec560011b1d6fcfe8ae4beffa74e2f9295474ce944edfe9002575d0e4
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux Disk Utility
+ Lists the disks, volumes and disk images, and mounts, erases, partitions,
+ checks and repairs them. The disks come from UDisks2; each filesystem it
+ formats needs the tools of its own package, all of which this one pulls in.
+
+Package: tilanux-dm
+Architecture: amd64
+Version: 1.0~tree20261215205727.406ef6ec-1+tb50f780a
+Priority: optional
+Section: x11
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 534
+Depends: adduser, tilanux-compositor, libc6 (>= 2.38), libgcc-s1 (>= 4.3), libpam0g (>= 0.99.7.1), libstdc++6 (>= 13), tilanux-foundation (>= 1.0~tree20261215205727.a557bbfe)
+Conflicts: titanium-dm
+Replaces: titanium-dm
+Filename: pool/trixie-nightly/main/tilanux-dm/tilanux-dm_1.0~tree20261215205727.406ef6ec-1+tb50f780a_amd64.deb
+Size: 154092
+MD5sum: d38d225406da1930fe8ba33368f0b2c4
+SHA1: 6307208a0fc67ec9777281e10a3a39464281972d
+SHA256: 1f837f5edcafe41a24f0366c487115f09293d167c9d6421f2af492ff276d556c
+SHA512: 433963d65471b928ee20373a7932e93b6d67a9bab6f06cbdd82e86a581323f3f37396976848249c979aca7999ea1e5d37a1462413284241c58f035449431b684
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux display manager
+ Runs the Tilanux login screen and the Wayland session a user logs in to,
+ Tilanux or any other desktop in wayland-sessions, and hands the display
+ between them without a black frame or the console in between.
+
+Package: tilanux-file-services
+Architecture: amd64
+Version: 1.0~tree20261215205727.3ac487b1-1+t7ee7e242
+Priority: optional
+Section: devel
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 1010
+Depends: udisks2, eject, fuse3, tilanux-framework (>= 2.0~tree20261215205727.bc85e744), libarchive13t64 (>= 3.4.0), libbz2-1.0, libc6 (>= 2.34), libfuse3-4 (>= 3.17.2), libgcc-s1 (>= 3.0), libicu76 (>= 76.1-1~), liblzfse1 (>= 1.0), liblzma5 (>= 5.1.1alpha+20120614), libmtp9t64 (>= 1.1.16), libsmbclient0 (>= 2:4.12.0+dfsg), libssh-4 (>= 0.11.1), libstdc++6 (>= 14), libudev1 (>= 183), libzip5 (>= 1.6.0), tilanux-foundation (>= 1.0~tree20261215205727.a557bbfe), zlib1g (>= 1:1.1.4)
+Breaks: tilanux-filemanager (<< 1.1~)
+Replaces: tilanux-filemanager (<< 1.1~)
+Filename: pool/trixie-nightly/main/tilanux-file-services/tilanux-file-services_1.0~tree20261215205727.3ac487b1-1+t7ee7e242_amd64.deb
+Size: 325512
+MD5sum: bd4b6494a06a86b4d612a152828b45a2
+SHA1: d3dfb2807cf986e83757f05b6e00086e33965eac
+SHA256: 4ea2d8e0fa30b707ff5ba4ba196918cec1886c6a1ddc25761c2048c77676234c
+SHA512: 902404b6ef7c8759f200deafcf51aef00bb96547027afd48877fc1f3ebd7c7ea3648c3253f5f22cc906f4bc6c1e1c4cf79ecf11cfc8fddb6411ae5934d70b619
+Homepage: https://github.com/Tilanux/tilanux
+Description: Mount and file operation services for Tilanux
+ D-Bus services for volumes, remote files, archives and transfers.
+
+Package: tilanux-filemanager
+Architecture: amd64
+Version: 1.1~tree20261215205727.7ddd17f0-1+t5e5c2a91
+Priority: optional
+Section: devel
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 2981
+Depends: tilanux-file-services, tilanux-ui1 (>= 2.0~tree20261215205727.f8f87efc), tilanux-framework (>= 2.0~tree20261215205727.bc85e744), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libicu76 (>= 76.1-1~), libstdc++6 (>= 14), tilanux-foundation (>= 1.0~tree20261215205727.a557bbfe)
+Conflicts: titanium-filemanager
+Replaces: titanium-filemanager
+Filename: pool/trixie-nightly/main/tilanux-filemanager/tilanux-filemanager_1.1~tree20261215205727.7ddd17f0-1+t5e5c2a91_amd64.deb
+Size: 813260
+MD5sum: 133720c5060c130c5ea0a90bfc2b6e98
+SHA1: a10fbffb5cc040088ac19fd2ea9b2a8f163b8622
+SHA256: 418a67acd3ab631fb6c2d3ebe46f293ddbb75215dd9a9f469a62d62dc33e23f1
+SHA512: cb1a14fb7ee5f488a83d64eb18130135c7630ff5c8e24f5792f045ac603c7c8b1d88369706b9b63f520e1c6c76cec5188bb5d2ad07bab5b88276bb4ad8e63414
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux File Manager
+
+Package: tilanux-foundation-dev
+Architecture: amd64
+Version: 1.0~tree20261215205727.a557bbfe-1+t4e16ee2e
+Priority: optional
+Section: libdevel
+Source: tilanux-foundation
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 227
+Depends: tilanux-foundation (= 1.0~tree20261215205727.a557bbfe-1+t4e16ee2e)
+Filename: pool/trixie-nightly/main/tilanux-foundation/tilanux-foundation-dev_1.0~tree20261215205727.a557bbfe-1+t4e16ee2e_amd64.deb
+Size: 46416
+MD5sum: f7544f9a0345c019d0cf2cf3406a38ea
+SHA1: 4b6cf66de6702e45543056a1c7c1a9f31c8a0caa
+SHA256: 3a76c8cd81d1afe2c4e509f90e0a9defd63ad9350073cc15edf405e95afd1d4a
+SHA512: 27e22bd77bbc61b159191dbf35f8bf5a6238cdaeb7664a0dee69279fcd33c8258a0abc78b4b25cad04e039ddae8f5c44a234ce48fd7762a64d9f6b060488535a
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux Foundation development files
+ C++ headers, CMake targets and translation support for native programs.
+
+Package: tilanux-foundation
+Architecture: amd64
+Version: 1.0~tree20261215205727.a557bbfe-1+t4e16ee2e
+Priority: optional
+Section: libs
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 1541
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 4.3), libicu76 (>= 76.1-1~), libstdc++6 (>= 14), libsystemd0 (>= 243)
+Filename: pool/trixie-nightly/main/tilanux-foundation/tilanux-foundation_1.0~tree20261215205727.a557bbfe-1+t4e16ee2e_amd64.deb
+Size: 499844
+MD5sum: 0d72061a28fcddadd360fb951440aa37
+SHA1: 2008a3c7568e55eb1522f1a4f63f0066b21929d9
+SHA256: 67bd3b12bdf9daa18623efda00152ff09da15ccb4330a9b91c3e6116bb5492bd
+SHA512: b37b2b8a44e752f5cc0ad468395121aa3a98d4261513b910c352b4df07f7b5717531886131530b998ccf332680f272b4997023a1dcafe3160bb6d1d3aebddb4c
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux Foundation and LaunchServices runtime
+ Event dispatch, IPC, localization, preferences and application discovery.
+
+Package: tilanux-framework-dev
+Architecture: amd64
+Version: 2.0~tree20261215205727.bc85e744-1+t63235800
+Priority: optional
+Section: libdevel
+Source: tilanux-framework
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 387
+Depends: tilanux-framework (= 2.0~tree20261215205727.bc85e744-1+t63235800), tilanux-ui-dev
+Breaks: tilanux-framework (<< 2.0~)
+Replaces: tilanux-framework (<< 2.0~)
+Filename: pool/trixie-nightly/main/tilanux-framework/tilanux-framework-dev_2.0~tree20261215205727.bc85e744-1+t63235800_amd64.deb
+Size: 55352
+MD5sum: 2ec4980d6c9868b7eec19d4060cd6294
+SHA1: 5edcf7fa9aa4fc96d93492a6084729941438d8ef
+SHA256: d828af7d9dcf4fcb494a0962ecd9e0372f5111953036de2cd77d00bdadcf1c1d
+SHA512: 29935dab0cb62df5f71e94a42532a111ca6708c2e79026f2f8d1f8d34fbd5cc96d016254a1501ad4a94b658298116f4fa28ea396602a593ff933dcce2750d496
+Homepage: https://github.com/Tilanux/tilanux
+Description: Development files for native system and document services
+ Headers and CMake targets for service clients, files and system information.
+
+Package: tilanux-framework
+Architecture: amd64
+Version: 2.0~tree20261215205727.bc85e744-1+t63235800
+Priority: optional
+Section: devel
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 10129
+Depends: tilanux-ui1 (>= 2.0~tree20261215205727.f8f87efc), bluez, gnome-keyring, libpam-gnome-keyring, network-manager, pipewire, pipewire-pulse, upower, wireplumber, libabsl20240722 (>= 20240722.0-1), libc6 (>= 2.38), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.9.1), libgcc-s1 (>= 3.4), libharfbuzz-subset0 (>= 6.0.0), libharfbuzz0b (>= 5.1.0), libhwy1t64 (>= 1.0.0), libicu76 (>= 76.1-1~), libjpeg62-turbo (>= 1.3.1), liblcms2-2 (>= 2.2+git20110628), libopenjp2-7 (>= 2.5.0), libpipewire-0.3-0t64 (>= 0.3.65), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 14), tilanux-foundation (>= 1.0~tree20261215205727.a557bbfe), zlib1g (>= 1:1.1.4)
+Conflicts: titanium-framework
+Replaces: titanium-framework
+Filename: pool/trixie-nightly/main/tilanux-framework/tilanux-framework_2.0~tree20261215205727.bc85e744-1+t63235800_amd64.deb
+Size: 3270228
+MD5sum: 6e1823e3cd83ec18aeb4e828ce64b04a
+SHA1: d9e685c3f7860344a6230db56a05d67f75ca3245
+SHA256: eb2da9eaf3981fcf0cfbaef9f0cbd8758f84e0152e5df2a72c5d64922949c8fa
+SHA512: 4a23eebb3ed05c6ea5d5bb76d71bc77c089863f96da56d976a4a4a124e06300be9161767fb451c70ffbe9f30d446cd187185e611853238671a50cef5ad61b20e
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux Framework
+
+Package: tilanux-ghostty-vt-dev
+Architecture: amd64
+Version: 1.0.1-1.20261215205727+tdf98992e
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Source: tilanux-ghostty-vt
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 22727
+Conflicts: titanium-ghostty-vt-dev
+Replaces: titanium-ghostty-vt-dev
+Filename: pool/trixie-nightly/main/tilanux-ghostty-vt/tilanux-ghostty-vt-dev_1.0.1-1.20261215205727+tdf98992e_amd64.deb
+Size: 3509504
+MD5sum: 615dabc4befb878c29d4a468e08b6886
+SHA1: cf1676c74b76dd9f629c268952f0c1eaf6102f9c
+SHA256: 93832323639eb4c818c20cc6c7f9cf5d44a0ba1366fd20a24f5d5b9ee5fb8ae5
+SHA512: 7196536b90faf3a735ca0935868c17b89905e9d0be09df847beb279e1ae6478ae97d971f447776adf20bc480f7f849ec998d1248d5f7ec6696a08819ddb13a2c
+Homepage: https://github.com/ghostty-org/ghostty
+Description: libghostty-vt as a static library for building tilanux-terminal
+ libghostty-vt parses terminal output and keeps a terminal's state: its
+ screens, scrollback, modes and colours, with render state, selection,
+ search and the encoding of keys, the mouse and pastes.
+ .
+ This package holds it only for building Tilanux: a static library and
+ headers in directories of their own and the pkg-config module
+ tilanux-ghostty-vt, none of which a distribution's libghostty-vt uses, so
+ both can be installed together. Nothing of it is needed at run time.
+
+Package: tilanux-icon-theme
+Architecture: all
+Version: 1.0~tree20261215205727.191c219d-1+ta22cc654
+Priority: optional
+Section: x11
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 47483
+Conflicts: titanium-icon-theme
+Replaces: titanium-icon-theme
+Filename: pool/trixie-nightly/main/tilanux-icon-theme/tilanux-icon-theme_1.0~tree20261215205727.191c219d-1+ta22cc654_all.deb
+Size: 3519204
+MD5sum: 54b831a9d1f68697175a936e6264b5a0
+SHA1: 166dcf7b74494ab120e298e835ceeb74b449c456
+SHA256: e0a77d3c8c296fb5bcdada5cdd2b8123cf07e95d9692b80134cc9bafcfa1bb5a
+SHA512: f5c01e3f7ae873017303618b991e35c7034df3f23609b7f8cbe9a1ac7abf57b88640213b8b7e0c40d50f6457074f17aae2130d958417071672d10b10beda16ad
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux icon theme
+ Tilanux icon theme based on WhiteSur-icon-theme (v2025-02-10).
+
+Package: tilanux-installer
+Architecture: amd64
+Version: 1.1~tree20261215205727.808e6839-1+te51fff63
+Priority: optional
+Section: admin
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 1387
+Depends: tilanux-release, tilanux-ui1 (>= 2.0~tree20261215205727.f8f87efc), dosfstools, e2fsprogs, fdisk, squashfs-tools, util-linux, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libicu76 (>= 76.1-1~), libstdc++6 (>= 14), tilanux-foundation (>= 1.0~tree20261215205727.a557bbfe)
+Conflicts: titanium-installer
+Replaces: titanium-installer
+Filename: pool/trixie-nightly/main/tilanux-installer/tilanux-installer_1.1~tree20261215205727.808e6839-1+te51fff63_amd64.deb
+Size: 373580
+MD5sum: c94a2c25a15010dc32541f5ccbd1395f
+SHA1: 23d1030bb4fe3cc47b3796f383b76c9a3e462424
+SHA256: 299e7d0a6433b5908a83781130796adb82f93a23890afa36c26072169306f910
+SHA512: ffe00b7dd60621ca779c2bcf18de70cbbe8f2f202d963f1618eb54cca32b0c8cea2a0389d366a8a8727786854b27e3dfb54d73e7b190c61e2e67e2e789726ce4
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux installer
+ Installs Tilanux from the live system onto a disk. It is meant for the live
+ image only: installing the system removes it. The Tilanux wordmark it
+ presents comes from the tilanux-release package's shared
+ /usr/share/tilanux/wordmark.png.
+
+Package: tilanux-plymouth-theme
+Architecture: all
+Version: 1.1~tree20261215205727.b6a1f6a9-1+t181015ca
+Priority: optional
+Section: misc
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 151
+Depends: plymouth, plymouth-label
+Conflicts: titanium-plymouth-theme
+Replaces: titanium-plymouth-theme
+Filename: pool/trixie-nightly/main/tilanux-plymouth-theme/tilanux-plymouth-theme_1.1~tree20261215205727.b6a1f6a9-1+t181015ca_all.deb
+Size: 100160
+MD5sum: 5f0694903686506e31f5f164a6bc7dbb
+SHA1: 86a1ce4cbcb7526f302740f6b17b16141dc1e96e
+SHA256: 463a96e59b52529e4cf6914d137ef3fa8abf93812cb5b359a3d4a7fa3077cd57
+SHA512: f7c09c120745f117c7a2c8203a964243c61ee1152432f6241260ded826b3e76e8c6f834940b1578e092b216c6c582e50badf2bb6d9951b5c4a16231a3cb97317
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux boot splash and boot menu themes
+ The Plymouth boot splash of Tilanux: the logo on a dark background with a
+ password prompt, and a plain text theme for consoles without graphics. Also
+ the GRUB theme, which shows the boot menu entries on the same background.
+
+Package: tilanux-preview
+Architecture: amd64
+Version: 1.0~tree20261215205727.71502177-1+t48ac26fe
+Priority: optional
+Section: graphics
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 932
+Depends: tilanux-ui1 (>= 2.0~tree20261215205727.f8f87efc), tilanux-framework (>= 2.0~tree20261215205727.bc85e744), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 14), tilanux-foundation (>= 1.0~tree20261215205727.a557bbfe)
+Conflicts: titanium-preview
+Replaces: titanium-preview
+Filename: pool/trixie-nightly/main/tilanux-preview/tilanux-preview_1.0~tree20261215205727.71502177-1+t48ac26fe_amd64.deb
+Size: 252256
+MD5sum: e48253b144fed8ec60ad3edaf619d8e9
+SHA1: f31034defda1b356c3b1a07d3b9488d458ae614f
+SHA256: df549d8b66aa477d59df8b80d2fe0a20560579a3d5e518b2e2449b66cf534c47
+SHA512: 58e833d1d0c87ed58421dd10e1d2bca8f98096c5eaab9b3a2eab795b5038b7718e57eaeb5fb5ccebede8192e079d97571b8513377aef0280991d78eb792ba8e9
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux Preview
+
+Package: tilanux-protocols
+Architecture: all
+Version: 1.0~tree20261215205727.e444b5de-1+t83e3d8a0
+Priority: optional
+Section: devel
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 88
+Filename: pool/trixie-nightly/main/tilanux-protocols/tilanux-protocols_1.0~tree20261215205727.e444b5de-1+t83e3d8a0_all.deb
+Size: 19164
+MD5sum: e9843318a5cd9dbabed8bcab1fde3733
+SHA1: 16b01dfcff14cdbc4f6d76a19b7920d1ccd94ff1
+SHA256: 4511f9786469383e3dafc24a9566923dc7150f43d79ff9f756d53d717f2bd8bb
+SHA512: e4ff86c4cba76a330754f75591298b38cfbaf587acb2e3626ec86b05f7875b94c2e3c644cdbcdd81423271fa060e0490dce5f882ddf476667440ab9233a76188
+Homepage: https://github.com/Tilanux/tilanux
+Description: Wayland protocol definitions for Tilanux
+ The shared XML inputs for native clients and the display server.
+
+Package: tilanux-qt-plugins
+Architecture: amd64
+Version: 1.0~tree20261215205727.8eb7b3a1-1+t685eafab
+Priority: optional
+Section: devel
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 491
+Depends: libc6 (>= 2.29), libcairo2 (>= 1.6.0), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.12.0), libheif1 (>= 1.4.0), libjxl0.11 (>= 0.7.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.2.0), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), librsvg2-2 (>= 2.52.5), libstdc++6 (>= 5), libwayland-client0 (>= 1.20.0), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Conflicts: titanium-qt-plugins
+Replaces: titanium-qt-plugins
+Filename: pool/trixie-nightly/main/tilanux-qt-plugins/tilanux-qt-plugins_1.0~tree20261215205727.8eb7b3a1-1+t685eafab_amd64.deb
+Size: 121056
+MD5sum: 01e51605c59e20b1b4ad7a0f6ba9e5a8
+SHA1: 55f50e5e2f54cec8b687348263aebaff28cfa042
+SHA256: d8c444edc248a803ac13ae5939bcdede632b315fac45bbd675858879016cb4d8
+SHA512: b2e3c6344f2f510a85f6e61db8dfe42fe96378b6c1ba5d2679f337263f709b82be8e8e561441be9c418673d5d05e97e384b2868ab80e3ed9c8b54cdfd29e1454
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux Qt Plugins
+
+Package: tilanux-release
+Architecture: all
+Version: 0.1.1.20261215205727+teb6b367b
+Priority: important
+Section: base
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 345
+Depends: base-files
+Conflicts: titanium-release
+Replaces: titanium-release
+Filename: pool/trixie-nightly/main/tilanux-release/tilanux-release_0.1.1.20261215205727+teb6b367b_all.deb
+Size: 340264
+MD5sum: dddc58aa966bced685953928d8f6014c
+SHA1: 163e791b76179b1b59e6d5f43c9816f169f5e895
+SHA256: cf52f3d4c947d96f097736dc430ec254bb80f3b11886cafd9dcfb481a9f8f9d9
+SHA512: 859e1dfd69ab0c3371bedbca4da098adb556b38b4c2d9ee801190cc7d322c2e8695685215be943c705fbdaef57153f77af19975815917496c68563a26b0102c0
+Homepage: https://tilanux.github.io/
+Description: Tilanux distribution release information and wordmark
+ The operating-system identity of the Tilanux distribution: /usr/lib/os-release
+ with NAME=Tilanux, ID=tilanux and ID_LIKE=debian, installed through a dpkg
+ diversion of the Debian base-files file so the installed system keeps
+ reporting its Debian foundation (VERSION_CODENAME=trixie) for package-manager
+ and third-party compatibility, and the shared Tilanux wordmark
+ /usr/share/tilanux/wordmark.png that programs present as the system's mark.
+ The Tilanux release (VERSION, VERSION_ID, PRETTY_NAME) is this project's own
+ product version, not Debian's; the release this file names is the release the
+ ISO of the same number is cut from.
+
+Package: tilanux-settings
+Architecture: amd64
+Version: 1.1~tree20261215205727.cc53a4b3-1+t024a6a3c
+Priority: optional
+Section: devel
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 4682
+Depends: power-profiles-daemon, tilanux-release, tilanux-ui1 (>= 2.0~tree20261215205727.f8f87efc), tilanux-framework (>= 2.0~tree20261215205727.bc85e744), tilanux-wallpapers, libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libexpat1 (>= 2.0.1), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 3.0), libicu76 (>= 76.1-1~), libstdc++6 (>= 14), libxcursor1 (>> 1.1.2), libxkbcommon0 (>= 0.8.0), tilanux-foundation (>= 1.0~tree20261215205727.a557bbfe)
+Conflicts: titanium-settings
+Replaces: titanium-settings
+Filename: pool/trixie-nightly/main/tilanux-settings/tilanux-settings_1.1~tree20261215205727.cc53a4b3-1+t024a6a3c_amd64.deb
+Size: 1126916
+MD5sum: b65403682ff3cab49c72fab7a65b435a
+SHA1: 974e2cf11c49795a5196a79acfe45f8a993d2f42
+SHA256: 875ef6df78432c267c1b2cf35edbc50f7293b232da40603febfae0fdb2f513fb
+SHA512: f1e4c26d76d24fd58c51ac5e6f1f9df846b1136771218249b4d3a5590d79ef678c2031326a4a95817d246c8ed22a8487c6065edfed041688c1f953cd16efaa10
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux Settings
+ The system's settings, About page included: it shows the Tilanux wordmark
+ of the tilanux-release package's shared /usr/share/tilanux/wordmark.png,
+ the Tilanux release and the Debian base as separate facts.
+
+Package: tilanux-system-information
+Architecture: amd64
+Version: 1.0~tree20261215205727.8d3c503a-1+ta7477afd
+Priority: optional
+Section: utils
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 89
+Depends: tilanux-settings, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libstdc++6 (>= 5), tilanux-foundation (>= 1.0~tree20261215205727.a557bbfe), tilanux-framework (>= 2.0~tree20261215205727.bc85e744), tilanux-ui1 (>= 2.0~tree20261215205727.f8f87efc)
+Filename: pool/trixie-nightly/main/tilanux-system-information/tilanux-system-information_1.0~tree20261215205727.8d3c503a-1+ta7477afd_amd64.deb
+Size: 23580
+MD5sum: 736100747a877760c11546d9b19336e1
+SHA1: 3d354f4d8e7f4e76796a462c9fd83e089e320e4f
+SHA256: ea8eee45e083a06e7dea56c0defb00489e73866f3b6e0635bbd62828b729f3ee
+SHA512: d936c3977d1c7274db52e3466748b696ba58b745b35c4296667e6401a5c247baa1029db650bab866469e7a33eb59f0683e22b6fd04dc28a88214706785e26d80
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux System Information
+ Displays hardware, storage and operating system details and opens the
+ corresponding System Settings page.
+
+Package: tilanux-system-monitor
+Architecture: amd64
+Version: 1.0~tree20261215205727.318b9138-1+te420999c
+Priority: optional
+Section: utils
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 687
+Depends: tilanux-framework (>= 2.0~tree20261215205727.bc85e744), tilanux-ui1 (>= 2.0~tree20261215205727.f8f87efc), libc6 (>= 2.34), libgcc-s1 (>= 3.0), libicu76 (>= 76.1-1~), libstdc++6 (>= 14), tilanux-foundation (>= 1.0~tree20261215205727.a557bbfe)
+Conflicts: titanium-system-monitor
+Replaces: titanium-system-monitor
+Filename: pool/trixie-nightly/main/tilanux-system-monitor/tilanux-system-monitor_1.0~tree20261215205727.318b9138-1+te420999c_amd64.deb
+Size: 172064
+MD5sum: b15906518b64883a58cf4d84c3e4ee47
+SHA1: 714ec15af9d914579b01fab0218aea3d2fd64c3b
+SHA256: fc8ea73b116d7928dd42c79e61f980a69307fe99eab434b6b68fbacc21521a19
+SHA512: 810364f1d334861a76ffa0151eaaa2c5de3281e1e06fc7809f3a8058eb0055ce45aa99f1bebf98a97daa362cff1dedf998e43a6353bb4613fac1c4d2d42b8277
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux Activity Monitor
+
+Package: tilanux-terminal
+Architecture: amd64
+Version: 1.0~tree20261215205727.3fccf438-1+t5ae26ddf
+Priority: optional
+Section: devel
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 3400
+Provides: x-terminal-emulator
+Depends: tilanux-ui1 (>= 2.0~tree20261215205727.f8f87efc), libc6 (>= 2.36), libgcc-s1 (>= 3.0), libpcre2-8-0 (>= 10.22), libstdc++6 (>= 14), libxkbcommon0 (>= 0.8.0), tilanux-foundation (>= 1.0~tree20261215205727.a557bbfe)
+Conflicts: titanium-terminal
+Replaces: titanium-terminal
+Filename: pool/trixie-nightly/main/tilanux-terminal/tilanux-terminal_1.0~tree20261215205727.3fccf438-1+t5ae26ddf_amd64.deb
+Size: 1078708
+MD5sum: 8b0d46f50ff820eba95b63de9b10fb0e
+SHA1: 7f82573d6bb179ca7c1c64d6b4ab23ad615be085
+SHA256: 6a752bd13a111c35601d4d283d37b93c7e2192840ece49e84aa5ad00a022f1c4
+SHA512: 1f8dbc48e1adf18a899d19f41e7159537f50625625998c4d2b7d3cd808ab5733b696d4acb81a26da8fbc4dc64776a6802a86f14bdd39e4eb07471dc1572e6881
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux Terminal
+
+Package: tilanux-text-editor
+Architecture: amd64
+Version: 1.0~tree20261215205727.7b573f10-1+t5179dad4
+Priority: optional
+Section: editors
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 1164
+Depends: tilanux-ui1 (>= 2.0~tree20261215205727.f8f87efc), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libicu76 (>= 76.1-1~), libpcre2-8-0 (>= 10.22), libstdc++6 (>= 14), tilanux-foundation (>= 1.0~tree20261215205727.a557bbfe)
+Conflicts: titanium-text-editor
+Replaces: titanium-text-editor
+Filename: pool/trixie-nightly/main/tilanux-text-editor/tilanux-text-editor_1.0~tree20261215205727.7b573f10-1+t5179dad4_amd64.deb
+Size: 328432
+MD5sum: 1712a73137783d29dec859eb5320ad12
+SHA1: 7933926f98b65ddc58287b0a10b13d2adf5d6e2e
+SHA256: dc529235df343c3d48080c77a9aad6e32f4d59fa6d8202580dff55ef7cd6f133
+SHA512: 44aa3074dcfc027a254d35e7aa152c8e139a0a0cc5edb31b7f7b4c90acb66054af214b2383483aa9697a1fcda354531d26756d4836636a7b02cc1f3712cc1f62
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux Text Editor
+
+Package: tilanux-platform-dev
+Architecture: amd64
+Version: 2.0~tree20261215205727.f8f87efc-1+t21e5be30
+Priority: optional
+Section: libdevel
+Source: tilanux-toolkit
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 50
+Depends: tilanux-ui-dev (= 2.0~tree20261215205727.f8f87efc-1+t21e5be30)
+Filename: pool/trixie-nightly/main/tilanux-toolkit/tilanux-platform-dev_2.0~tree20261215205727.f8f87efc-1+t21e5be30_amd64.deb
+Size: 12928
+MD5sum: 420fafaee8d33af7815eb24929a008f4
+SHA1: 6ce10e9f59ee087b7f4a9d6609bde7fd652f0a13
+SHA256: 292fbc3b677621569b0b59eae02cf4ad47ff29b6ad5b7bcb1e91e0bae0712692
+SHA512: f43d566012e38a627f6029f03a361ce472d8c6058479470dcbf2afc5979b2b59e49b7a06eba22a242d1a287032358c634c6a6c0232f48891333648b947cc2c8b
+Homepage: https://github.com/Tilanux/tilanux
+Description: Internal native host and test interfaces
+ Embedded rendering, trusted session connections and test drivers for
+ components maintained with the system.
+
+Package: tilanux-toolkit
+Architecture: amd64
+Version: 2.0~tree20261215205727.f8f87efc-1+t21e5be30
+Priority: optional
+Section: oldlibs
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 15
+Depends: tilanux-ui1 (= 2.0~tree20261215205727.f8f87efc-1+t21e5be30)
+Filename: pool/trixie-nightly/main/tilanux-toolkit/tilanux-toolkit_2.0~tree20261215205727.f8f87efc-1+t21e5be30_amd64.deb
+Size: 3976
+MD5sum: 32c238e1b9531765ff3a1aaca8a4fafe
+SHA1: 8ff0c4d6fac3604d418e2f1e0c2c1eca3c152224
+SHA256: df2347d97774c87249cdb0a619561980e5e83ea4b00f65ac4ada194fa1851cd6
+SHA512: 9ec3d34ff6122bbb16335d5d0e2aea6d39a3d4ca671e9f0d88e97dd0d54ca95ccbf5c4ef05558d0f4bc904a1940b1ab5cc74e417115376eb681d48eeb9c677c3
+Homepage: https://github.com/Tilanux/tilanux
+Description: Transitional package for TilanuxUI
+ Updates the native runtime on existing Tilanux installations.
+
+Package: tilanux-ui-dev
+Architecture: amd64
+Version: 2.0~tree20261215205727.f8f87efc-1+t21e5be30
+Priority: optional
+Section: libdevel
+Source: tilanux-toolkit
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 379
+Depends: tilanux-ui1 (= 2.0~tree20261215205727.f8f87efc-1+t21e5be30), tilanux-foundation-dev
+Filename: pool/trixie-nightly/main/tilanux-toolkit/tilanux-ui-dev_2.0~tree20261215205727.f8f87efc-1+t21e5be30_amd64.deb
+Size: 78576
+MD5sum: bd27d7ac06cf34254eb70e61b90ac2af
+SHA1: ae719e9ef4be44f418c1e56cfd4f46a34463f2d4
+SHA256: 752715ad526d2c6d897136f85db04017151512030755d346229b29aefeae2ce9
+SHA512: 722ffb77c125c1c732912a80de6e5fceb577f89f57d875fa4d0cb3094b173840d06a537a3d500f66a980e529047b5f02443ff3c58b2da309772533810dbc6f27
+Homepage: https://github.com/Tilanux/tilanux
+Description: TilanuxUI development files
+ C++ headers and CMake targets for native graphical applications.
+
+Package: tilanux-ui1
+Architecture: amd64
+Version: 2.0~tree20261215205727.f8f87efc-1+t21e5be30
+Priority: optional
+Section: libs
+Source: tilanux-toolkit
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 9452
+Depends: libc6 (>= 2.38), libegl1, libexpat1 (>= 2.1~beta3), libfontconfig1 (>= 2.13.0), libfreetype6 (>= 2.11.1), libgcc-s1 (>= 3.0), libgles2, libharfbuzz0b (>= 2.1.1), libheif1 (>= 1.8.0), libicu76 (>= 76.1-1~), libjpeg62-turbo (>= 1:1.5.0), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 14), libtiff6 (>= 4.0.3), libwayland-client0 (>= 1.23), libwayland-egl1 (>= 1.23), libwebp7 (>= 1.5.0), libwebpdemux2 (>= 1.5.0), libxkbcommon0 (>= 0.8.0), tilanux-foundation (>= 1.0~tree20261215205727.a557bbfe), zlib1g (>= 1:1.1.4)
+Recommends: libjxl0.11
+Conflicts: titanium-toolkit
+Breaks: tilanux-toolkit (<< 2.0~)
+Replaces: tilanux-toolkit (<< 2.0~), titanium-toolkit
+Filename: pool/trixie-nightly/main/tilanux-toolkit/tilanux-ui1_2.0~tree20261215205727.f8f87efc-1+t21e5be30_amd64.deb
+Size: 3055236
+MD5sum: 6ca32b437c4f09f61e4ad5e4faf8d4f3
+SHA1: 4c75835ba9159590d86c5ec1f0ee9bddb41a9786
+SHA256: 0f0d5621889dfe766452c55dbbf13a46dcdfbcf9e7e1e40a259b9938d3a48ce4
+SHA512: 02b72804f974bef85d73cc1828c1c9f4017a027b134bc7b5d7847794b1cb053d630f1cbf97543b4236e6e6dee387217e1e50e912c23bc5097a1635632a7cebd3
+Homepage: https://github.com/Tilanux/tilanux
+Description: TilanuxUI and CoreGraphics runtime
+ Native Wayland windows, controls, drawing and image codecs.
+
+Package: tilanux-video-player
+Architecture: amd64
+Version: 1.0~tree20261215205727.55984b4c-1+t4529b3cd
+Priority: optional
+Section: video
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 1411
+Depends: tilanux-ui1 (>= 2.0~tree20261215205727.f8f87efc), libmpv2, libc6 (>= 2.38), libgcc-s1 (>= 4.3), libicu76 (>= 76.1-1~), libstdc++6 (>= 14), tilanux-foundation (>= 1.0~tree20261215205727.a557bbfe)
+Conflicts: titanium-video-player
+Replaces: titanium-video-player
+Filename: pool/trixie-nightly/main/tilanux-video-player/tilanux-video-player_1.0~tree20261215205727.55984b4c-1+t4529b3cd_amd64.deb
+Size: 393636
+MD5sum: 72c985380f345e5b90462a6dc98fccb1
+SHA1: ad820ebd76e565b0fdd47cd81bc9960189828a81
+SHA256: bcc02432518c2889d6420a102c42faba17763d9bd739f0529149fbc7378ecc13
+SHA512: 83d4b76f4dfb684405bda1529cafb9bcebb032cb0b7c5ef65583e0900cccbf061deafec4a78972b9b3b1d628e64a2d9dcdc5890658506bdce0112c4f5c18fe07
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux Video Player
+
+Package: tilanux-wallpapers
+Architecture: all
+Version: 1.0~tree20261215205727.e57bebff-1+t6ad4837c
+Priority: optional
+Section: devel
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 42317
+Conflicts: titanium-wallpapers
+Replaces: titanium-wallpapers
+Filename: pool/trixie-nightly/main/tilanux-wallpapers/tilanux-wallpapers_1.0~tree20261215205727.e57bebff-1+t6ad4837c_all.deb
+Size: 43121572
+MD5sum: 205ed0cfd91a350889b85231ed8ca180
+SHA1: d41731d3ffd5512f28138e9892174bb769dad2a3
+SHA256: 945d943fb55e8e205613dcce46b66df17f23c309c77b993a8e8df391e50b7a07
+SHA512: 0f1502878e7252472f394764965b90090b45a5582dce07aa6b23cee8c7ee201bf4bb3a71e43d9212e78a17daa9741449f194b44fc3dd5f2e4817f473761b9185
+Homepage: https://github.com/Tilanux/tilanux
+Description: Tilanux Wallpapers
+
+Package: xdg-desktop-portal-tilanux
+Architecture: amd64
+Version: 1.0~tree20261215205727.669cc245-1+tb38f5d0c
+Priority: optional
+Section: x11
+Maintainer: Asaad Khan <developer.asaad@gmail.com>
+Installed-Size: 575
+Depends: xdg-desktop-portal, tilanux-foundation (>= 1.0~tree20261215205727.a557bbfe), libc6 (>= 2.34), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.3), libpipewire-0.3-0t64 (>= 1.3.81), libstdc++6 (>= 14), libsystemd0 (>= 221), libwayland-client0 (>= 1.20.0)
+Recommends: tilanux-compositor
+Conflicts: xdg-desktop-portal-titanium
+Replaces: xdg-desktop-portal-titanium
+Filename: pool/trixie-nightly/main/xdg-desktop-portal-tilanux/xdg-desktop-portal-tilanux_1.0~tree20261215205727.669cc245-1+tb38f5d0c_amd64.deb
+Size: 188436
+MD5sum: e133033e51235fe13f4109fc11813314
+SHA1: eab2ebb73c4199b57306f90e993509fa6a7cf8fe
+SHA256: 8aa6bf5a0ecf103a7305589c8644328a215a1a108ae1eddceba09e1e81c345f3
+SHA512: 03e5ad73f9abcb6080cee47c8bfdc39a8a4c7292412ae01b00f721504b2f88b1f11d4db9bc17b61baaf03e7091807b9f56791be210dd5259fd35249e376df410
+Homepage: https://github.com/Tilanux/tilanux
+Description: xdg-desktop-portal backend for Tilanux
+ File chooser, screenshot, screen cast and the other desktop portals of the
+ Tilanux desktop, for sandboxed and other applications.
+
